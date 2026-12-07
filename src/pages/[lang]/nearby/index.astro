@@ -1,0 +1,15 @@
+---
+import BaseLayout from '../../../layouts/BaseLayout.astro';
+import NearbyDirectory from '../../../components/NearbyDirectory.astro';
+
+export function getStaticPaths() {
+  return ['en', 'zh'].map((lang) => ({ params: { lang } }));
+}
+
+const chinese = Astro.params.lang === 'zh';
+const title = chinese ? '金边夜市周边景点｜金边游览指南' : 'Places to Visit near Phnom Penh Night Market';
+const description = chinese ? '查找金边夜市周边的寺庙、博物馆、市集、建筑地标和近郊景点。' : 'Find temples, museums, markets, architecture and excursions from Phnom Penh Night Market.';
+---
+<BaseLayout {title} {description} showMarketSchema={false}>
+  <NearbyDirectory />
+</BaseLayout>

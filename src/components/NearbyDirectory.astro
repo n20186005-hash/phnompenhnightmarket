@@ -1,0 +1,39 @@
+---
+import { getI18n } from '../i18n/ui';
+import { getPlace, placeSlugs } from '../i18n/nearbyDirectory';
+
+const { lang } = getI18n(Astro.url);
+const prefix = lang === 'km' ? '/' : `/${lang}/`;
+const places = placeSlugs.map((slug) => ({ slug, ...getPlace(slug, lang) }));
+const labels = lang === 'zh'
+  ? { title: '金边夜市周边景点', description: '从夜市出发，查找金边的寺庙、博物馆、市集、建筑地标和近郊游览地点。', guide: '查看游览指南', walk: '市区游览', trip: '近郊短途游' }
+  : lang === 'km'
+    ? { title: 'កន្លែងទេសចរណ៍ជុំវិញផ្សាររាត្រីភ្នំពេញ', description: 'ស្វែងរកវត្ត សារមន្ទីរ ផ្សារ អគារសំខាន់ៗ និងកន្លែងកម្សាន្តជាយក្រុង ចេញពីផ្សាររាត្រី។', guide: 'អានមគ្គុទ្ទេសក៍', walk: 'កន្លែងទស្សនាក្នុងក្រុង', trip: 'ដំណើរកម្សាន្តជាយក្រុង' }
+    : { title: 'Places to visit near Phnom Penh Night Market', description: 'Find temples, museums, markets, architectural landmarks and short excursions from the night market.', guide: 'Read the visitor guide', walk: 'City sights', trip: 'Trips beyond central Phnom Penh' };
+const outer = ['choeung-ek', 'koh-dach', 'phnom-penh-safari', 'amarak-farm', 'win-win-memorial', 'garden-city-water-park', 'phnom-oudong', 'tonle-bati', 'phnom-chisor', 'phnom-tamao', 'mekong-island'];
+const groups = [
+  { heading: labels.walk, places: places.filter((p) => !outer.includes(p.slug)) },
+  { heading: labels.trip, places: places.filter((p) => outer.includes(p.slug)) },
+];
+---
+<article class="mx-auto max-w-6xl px-4 py-12">
+  <h1 class="text-4xl font-extrabold text-gray-900">{labels.title}</h1>
+  <p class="mt-4 max-w-3xl text-lg text-gray-600">{labels.description}</p>
+  {groups.map(({ heading, places }) => (
+    <section class="mt-10">
+      <h2 class="text-2xl font-bold text-gray-900">{heading}</h2>
+      <div class="mt-4 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
+        {places.map((p) => (
+          <a class="group overflow-hidden rounded-2xl border border-teal-100 bg-white shadow-sm hover:border-teal-300 hover:shadow-md" href={`${prefix}nearby/${p.slug}/`}>
+            {p.pictures[0] && <img src={p.pictures[0]} alt={p.name} class="h-40 w-full object-cover" width="640" height="400" loading="lazy" decoding="async" />}
+            <div class="p-5">
+              <h3 class="font-bold text-gray-900 group-hover:text-teal-700">{p.name}</h3>
+              <p class="mt-2 text-sm text-gray-600">{p.type}</p>
+              <span class="mt-4 inline-block text-sm font-semibold text-teal-700">{labels.guide} →</span>
+            </div>
+          </a>
+        ))}
+      </div>
+    </section>
+  ))}
+</article>

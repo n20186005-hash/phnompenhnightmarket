@@ -1,0 +1,920 @@
+{
+  "sosoro": {
+    "kind": "museum",
+    "area": "Daun Penh",
+    "locality": "Phnom Penh",
+    "photo": [
+      "/nearby/sosoro-1.webp",
+      "https://visitcambodia.info/phnompenh?lang=en",
+      "https://visitcambodia.info/assets/fast-v5-12af76909693df-360.webp"
+    ],
+    "content": {
+      "en": {
+        "name": "SOSORO Museum",
+        "body": "A former colonial-era municipal building now houses Cambodia’s museum of money and economic history; follow the displays from early exchange to the modern riel.",
+        "manager": "National Bank of Cambodia"
+      },
+      "zh": {
+        "name": "柬埔寨货币与经济博物馆",
+        "body": "殖民时期的市政旧楼如今是货币博物馆，展线从早期交换讲到现代瑞尔，留意各时期货币上使用的图案。",
+        "manager": "柬埔寨国家银行"
+      },
+      "km": {
+        "name": "សារមន្ទីរ ស.ស.រ",
+        "body": "អគាររដ្ឋបាលចាស់សម័យអាណានិគមក្លាយជាសារមន្ទីររូបិយវត្ថុ។ តាមដានពីការដោះដូរបុរាណដល់ប្រាក់រៀលសម័យថ្មី។",
+        "manager": "ធនាគារជាតិនៃកម្ពុជា"
+      }
+    }
+  },
+  "post-office": {
+    "kind": "exterior",
+    "area": "Street 13, Daun Penh",
+    "locality": "Phnom Penh",
+    "photo": [
+      "/nearby/post-office-1.webp",
+      "https://www.greatvaluevacations.com/travel-inspiration/free-things-to-do-in-phnom-penh",
+      "https://res.cloudinary.com/djcyhbk2e/image/upload/c_limit%2Cf_auto%2Cq_50%2Cw_1400/v1/gvv/prod/jsy7kazmo9lobakhlrsl"
+    ],
+    "content": {
+      "en": {
+        "name": "Phnom Penh Post Office",
+        "body": "The historic post office anchors the old colonial square. Stand across the square to see the central entrance, repeated arches and pale facade together.",
+        "manager": "Cambodia Post"
+      },
+      "zh": {
+        "name": "金边邮政总局",
+        "body": "邮政总局是旧城广场的核心建筑。从广场对面看过去，中轴入口、连续拱窗和浅色外墙可以一起入镜。",
+        "manager": "柬埔寨邮政"
+      },
+      "km": {
+        "name": "ប្រៃសណីយ៍កម្ពុជា ភ្នំពេញ",
+        "body": "អគារប្រៃសណីយ៍ចាស់ស្ថិតនៅក្បែរទីលានសម័យអាណានិគម។ ឈរនៅម្ខាងទៀតនៃទីលានដើម្បីមើលច្រកកណ្ដាល និងបង្អួចរាងធ្នូ។",
+        "manager": "ប្រៃសណីយ៍កម្ពុជា"
+      }
+    }
+  },
+  "raffles-le-royal": {
+    "kind": "exterior",
+    "area": "Rukhak Vithei Daun Penh, Daun Penh",
+    "locality": "Phnom Penh",
+    "photo": [
+      "/nearby/raffles-le-royal-1.webp",
+      "https://visitcambodia.info/phnompenh?lang=en",
+      "https://visitcambodia.info/wallpapers/e82afdaa-b28f-4b21-93f2-06f08bf98683.webp"
+    ],
+    "content": {
+      "en": {
+        "name": "Raffles Hotel Le Royal",
+        "body": "The hotel opened in 1929. From the public frontage, look for the long, low facade, verandas and garden setback that set it apart from the commercial blocks nearby.",
+        "manager": "Raffles Hotel Le Royal"
+      },
+      "zh": {
+        "name": "莱佛士皇家酒店",
+        "body": "酒店于 1929 年开业。从临街公共区域观察低而宽的楼体、回廊和退入街线的花园。",
+        "manager": "莱佛士皇家酒店"
+      },
+      "km": {
+        "name": "សណ្ឋាគារ រ៉ាហ្វល ឡឺរ៉ូយ៉ាល់",
+        "body": "សណ្ឋាគារបើកនៅឆ្នាំ ១៩២៩។ ពីមុខអគារតាមផ្លូវសាធារណៈ មើលមុខអគារទាបវែង រានហាល និងសួនច្បារ។",
+        "manager": "សណ្ឋាគារ រ៉ាហ្វល ឡឺរ៉ូយ៉ាល់"
+      }
+    }
+  },
+  "wat-botum": {
+    "kind": "temple",
+    "area": "Samdach Sothearos Boulevard, Daun Penh",
+    "locality": "Phnom Penh",
+    "photo": [
+      "/nearby/wat-botum-1.webp",
+      "https://commons.wikimedia.org/wiki/File:2016_Phnom_Penh%2C_Wat_Botum_%2809%29.jpg",
+      "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b9/2016_Phnom_Penh%2C_Wat_Botum_%2809%29.jpg/250px-2016_Phnom_Penh%2C_Wat_Botum_%2809%29.jpg"
+    ],
+    "content": {
+      "en": {
+        "name": "Wat Botum",
+        "body": "This royal monastery is associated with the Dhammayuttika order. Look along the courtyard edges for the contrast between the sanctuary’s layered roof and the many funerary stupas.",
+        "manager": "Wat Botum monastic community"
+      },
+      "zh": {
+        "name": "波东寺",
+        "body": "这座皇家寺院与法相应派有关。沿庭院边缘走，可以看见主殿层叠屋顶与周围成排佛塔的对比。",
+        "manager": "波东寺僧团"
+      },
+      "km": {
+        "name": "វត្តបទុមវតី",
+        "body": "វត្តរាជវង្សនេះមានទំនាក់ទំនងនឹងគណៈធម្មយុត្តិកនិកាយ។ នៅគែមទីធ្លា សង្កេតដំបូលព្រះវិហារជាន់ៗ និងចេតិយជុំវិញ។",
+        "manager": "សហគមន៍ព្រះសង្ឃវត្តបទុមវតី"
+      }
+    }
+  },
+  "wat-langka": {
+    "kind": "temple",
+    "area": "BKK1, Boeung Keng Kang",
+    "locality": "Phnom Penh",
+    "photo": [
+      "/nearby/wat-langka-1.webp",
+      "https://commons.wikimedia.org/wiki/File:2016_Phnom_Penh%2C_Wat_Langka_%2823%29.jpg",
+      "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/83/2016_Phnom_Penh%2C_Wat_Langka_%2823%29.jpg/250px-2016_Phnom_Penh%2C_Wat_Langka_%2823%29.jpg"
+    ],
+    "content": {
+      "en": {
+        "name": "Wat Langka",
+        "body": "Set behind the streets near Independence Monument, Wat Langka is a living centre of Buddhist study. Look from the gate toward the worship hall and the more secluded courtyard beyond.",
+        "manager": "Wat Langka monastic community"
+      },
+      "zh": {
+        "name": "兰卡寺",
+        "body": "兰卡寺位于独立纪念碑附近街区，是仍在使用的佛教研习场所。从山门往里看，主殿之后还有更安静的庭院。",
+        "manager": "兰卡寺僧团"
+      },
+      "km": {
+        "name": "វត្តលង្កា",
+        "body": "វត្តលង្កានៅក្បែរវិមានឯករាជ្យ ជាកន្លែងសិក្សាព្រះពុទ្ធសាសនា។ ពីច្រកចូល មើលព្រះវិហារ និងទីធ្លាស្ងប់ស្ងាត់ខាងក្នុង។",
+        "manager": "សហគមន៍ព្រះសង្ឃវត្តលង្កា"
+      }
+    }
+  },
+  "russian-market": {
+    "kind": "market",
+    "area": "Street 155, Tuol Tom Poung",
+    "locality": "Phnom Penh",
+    "photo": [
+      "/nearby/russian-market-1.webp",
+      "https://visitcambodia.info/phnompenh?lang=en",
+      "https://visitcambodia.info/assets/fast-v5-1a4ed1c9216a39-360.webp"
+    ],
+    "content": {
+      "en": {
+        "name": "Russian Market (Phsar Tuol Tom Poung)",
+        "body": "This covered market mixes clothing and craft stalls with food counters and neighbourhood traders. Walk the perimeter first to see how the entrances break up the block, then choose one aisle for browsing.",
+        "manager": "Local market administration"
+      },
+      "zh": {
+        "name": "俄罗斯市场（堆多姆奔市场）",
+        "body": "这座室内市场把服装、手工艺、小吃柜台和街坊摊贩聚在一起。先走外围找准各个入口，再选一条通道进去慢逛。",
+        "manager": "市场管理处"
+      },
+      "km": {
+        "name": "ផ្សារទួលទំពូង",
+        "body": "ផ្សារមានដំបូលនេះមានតូបសម្លៀកបំពាក់ សិប្បកម្ម អាហារ និងអ្នកលក់ក្នុងសង្កាត់។ ដើរជុំវិញរកច្រកចូលសិន រួចជ្រើសច្រកមួយដើម្បីដើរមើល។",
+        "manager": "រដ្ឋបាលផ្សារ"
+      }
+    }
+  },
+  "tuol-sleng": {
+    "kind": "memorial",
+    "area": "Street 113, Boeung Keng Kang",
+    "locality": "Phnom Penh",
+    "photo": [
+      "/nearby/tuol-sleng-1.webp",
+      "https://visitcambodia.info/phnompenh?lang=en",
+      "https://visitcambodia.info/assets/fast-v5-f46cf8df021457-360.webp"
+    ],
+    "content": {
+      "en": {
+        "name": "Tuol Sleng Genocide Museum",
+        "body": "The Khmer Rouge converted a school into the S-21 detention centre. The classrooms, courtyard and surviving records explain the site's former use and document the people imprisoned here.",
+        "manager": "Tuol Sleng Genocide Museum"
+      },
+      "zh": {
+        "name": "吐斯廉屠杀博物馆",
+        "body": "红色高棉把原校舍改成了 S-21 拘禁中心。教室、庭院和留存档案呈现了这处地点的历史，也记录了曾被关押于此的人。",
+        "manager": "吐斯廉屠杀博物馆"
+      },
+      "km": {
+        "name": "សារមន្ទីរឧក្រិដ្ឋកម្មប្រល័យពូជសាសន៍ទួលស្លែង",
+        "body": "ខ្មែរក្រហមបានបម្លែងសាលារៀនទៅជាមន្ទីរឃុំឃាំង ស-២១។ បន្ទប់រៀន ទីធ្លា និងឯកសារនៅសល់បង្ហាញពីប្រវត្តិទីតាំង និងអ្នកជាប់ឃុំ។",
+        "manager": "សារមន្ទីរទួលស្លែង"
+      }
+    }
+  },
+  "choeung-ek": {
+    "kind": "memorial",
+    "area": "Choeung Ek, Dangkao",
+    "locality": "Phnom Penh",
+    "photo": [
+      "/nearby/choeung-ek-1.webp",
+      "https://visitcambodia.info/phnompenh?lang=en",
+      "https://visitcambodia.info/wallpapers/4150407a-03a3-4678-ab14-0a5be3d247b2.webp"
+    ],
+    "content": {
+      "en": {
+        "name": "Choeung Ek Genocidal Center",
+        "body": "This memorial south of Phnom Penh preserves a Khmer Rouge execution and burial site. The central stupa and the paths around the graves are places for remembrance; allow time to listen to the interpretation.",
+        "manager": "Choeung Ek Genocidal Center"
+      },
+      "zh": {
+        "name": "钟屋杀戮场纪念中心",
+        "body": "金边南郊的纪念中心保留了红色高棉时期的处决与埋葬地点。沿墓地步道参观中央纪念塔，留足时间听导览。",
+        "manager": "钟屋纪念中心"
+      },
+      "km": {
+        "name": "មជ្ឈមណ្ឌលប្រល័យពូជសាសន៍ជើងឯក",
+        "body": "ទីរំឭកខាងត្បូងភ្នំពេញរក្សាទីតាំងសម្លាប់ និងកប់សពសម័យខ្មែរក្រហម។ ទុកពេលស្ដាប់ការពន្យល់តាមផ្លូវជុំវិញរណ្ដៅ និងចេតិយកណ្ដាល។",
+        "manager": "មជ្ឈមណ្ឌលជើងឯក"
+      }
+    }
+  },
+  "sihanouk-statue": {
+    "kind": "public",
+    "area": "Sihanouk Boulevard, Daun Penh",
+    "locality": "Phnom Penh",
+    "photo": [
+      "/nearby/sihanouk-statue-1.webp",
+      "https://visitcambodia.info/phnompenh?lang=en",
+      "https://visitcambodia.info/wallpapers/897af42f-3291-4e46-bffe-169c33220f43.webp"
+    ],
+    "content": {
+      "en": {
+        "name": "Norodom Sihanouk Memorial",
+        "body": "The statue of the late King Father stands under a Khmer-style pavilion east of Independence Monument. From the public walkway, line up the pavilion roof and the processional axis through the park.",
+        "manager": "Public commemorative grounds"
+      },
+      "zh": {
+        "name": "诺罗敦·西哈努克纪念像",
+        "body": "先王纪念像立在独立纪念碑以东的高棉式亭内。沿公共步道走到正面，可以同时观察亭顶和公园中轴的关系。",
+        "manager": "公共纪念场地"
+      },
+      "km": {
+        "name": "ព្រះបរមរូបព្រះបាទនរោត្តម សីហនុ",
+        "body": "ព្រះបរមរូបព្រះបរមរតនកោដ្ឋស្ថិតក្នុងព្រះពន្លារចនាបថខ្មែរ ខាងកើតវិមានឯករាជ្យ។ ពីផ្លូវដើរសាធារណៈ មើលដំបូល និងអ័ក្សកណ្ដាលសួន។",
+        "manager": "ទីធ្លារំឭកសាធារណៈ"
+      }
+    }
+  },
+  "friendship-monument": {
+    "kind": "public",
+    "area": "Wat Botum Park, Daun Penh",
+    "locality": "Phnom Penh",
+    "photo": [
+      "/nearby/friendship-monument-1.webp",
+      "https://visitcambodia.info/phnompenh?lang=en",
+      "https://visitcambodia.info/wallpapers/2f7a1a75-d82d-471c-aaaf-9f3b3e9747dd.webp"
+    ],
+    "content": {
+      "en": {
+        "name": "Cambodia–Vietnam Friendship Monument",
+        "body": "Built after the fall of the Khmer Rouge, the memorial shows soldiers beside a Cambodian mother and child. View the composition from the park path before walking around to see it in profile.",
+        "manager": "Public commemorative grounds"
+      },
+      "zh": {
+        "name": "柬越友谊纪念碑",
+        "body": "纪念碑建于红色高棉政权垮台之后，塑像组合包括军人及柬埔寨母子。从公园步道先看正面，再沿外围观察侧面轮廓。",
+        "manager": "公共纪念场地"
+      },
+      "km": {
+        "name": "វិមានមិត្តភាពកម្ពុជា វៀតណាម",
+        "body": "វិមានសាងសង់ក្រោយការដួលរលំរបបខ្មែរក្រហម។ រូបចម្លាក់បង្ហាញទាហាន និងម្ដាយកូនខ្មែរ។ មើលពីមុខសិន រួចដើរតាមផ្លូវសួនទៅមើលពីចំហៀង។",
+        "manager": "ទីធ្លារំឭកសាធារណៈ"
+      }
+    }
+  },
+  "chaktomuk-hall": {
+    "kind": "exterior",
+    "area": "Sisowath Quay, Daun Penh",
+    "locality": "Phnom Penh",
+    "photo": [
+      "/nearby/chaktomuk-hall-1.webp",
+      "https://visitcambodia.info/phnompenh?lang=en",
+      "https://visitcambodia.info/wallpapers/22d06a9b-1ff2-43bc-9db6-88bb9800f361.webp"
+    ],
+    "content": {
+      "en": {
+        "name": "Chaktomuk Conference Hall",
+        "body": "Vann Molyvann designed this mid-century venue with a distinctive fan-shaped plan. From the approach, look at how the roof broadens toward the auditorium; consult the event programme for a chance to go inside.",
+        "manager": "Chaktomuk Conference Hall"
+      },
+      "zh": {
+        "name": "四臂湾会议厅",
+        "body": "建筑师万莫利万为这座二十世纪中叶的会堂设计了扇形平面。从入口一侧看屋顶如何向观众席展开，想进场可先查活动日程。",
+        "manager": "四臂湾会议厅"
+      },
+      "km": {
+        "name": "សាលសន្និសីទចតុមុខ",
+        "body": "លោក វណ្ណ មូលីវណ្ណ រចនាសាលនេះឱ្យមានប្លង់រាងកង្ហារ។ ពីច្រកចូល មើលដំបូលដែលរីកធំទៅខាងកន្លែងអង្គុយ ហើយពិនិត្យកម្មវិធីមុនចូល។",
+        "manager": "សាលសន្និសីទចតុមុខ"
+      }
+    }
+  },
+  "bassac-lane": {
+    "kind": "market",
+    "area": "Street 308, Chamkar Mon",
+    "locality": "Phnom Penh",
+    "photo": [
+      "/nearby/bassac-lane-1.webp",
+      "https://visitcambodia.info/phnompenh?lang=en",
+      "https://visitcambodia.info/wallpapers/a870a085-14c2-4d7e-a333-3a73d3573a10.webp"
+    ],
+    "content": {
+      "en": {
+        "name": "Bassac Lane",
+        "body": "This narrow lane off Street 308 concentrates small bars and dining rooms behind compact frontages. Arrive before the busiest part of the evening to compare the menus and see how seating spills toward the lane.",
+        "manager": "Individual venues"
+      },
+      "zh": {
+        "name": "巴萨克巷",
+        "body": "这条小巷从 308 街拐入，紧凑的店面后是小酒吧和餐馆。晚间高峰前到场，可以从容看菜单，也能看见室外座位如何沿巷展开。",
+        "manager": "各店独立经营"
+      },
+      "km": {
+        "name": "ច្រកបាសាក់",
+        "body": "ច្រកតូចក្បែរផ្លូវ ៣០៨ មានបារ និងភោជនីយដ្ឋានតូចៗ។ មកមុនពេលមមាញឹកពេលល្ងាច ដើម្បីមើលមុខម្ហូប និងកន្លែងអង្គុយតាមច្រក។",
+        "manager": "ហាងនីមួយៗ"
+      }
+    }
+  },
+  "olympic-stadium": {
+    "kind": "exterior",
+    "area": "Sihanouk Boulevard, Phnom Penh",
+    "locality": "Phnom Penh",
+    "photo": [
+      "/nearby/olympic-stadium-1.webp",
+      "https://visitcambodia.info/phnompenh?lang=en",
+      "https://visitcambodia.info/wallpapers/0c1b578f-a093-43a3-883a-5bc65bc451fa.webp"
+    ],
+    "content": {
+      "en": {
+        "name": "National Olympic Stadium",
+        "body": "Vann Molyvann’s 1960s sports complex uses raised embankments and broad approaches to shape the stadium. Look from the public approach at the stepped profile, then check the sports schedule if you want to see it in use.",
+        "manager": "National Olympic Stadium"
+      },
+      "zh": {
+        "name": "金边国家奥林匹克体育场",
+        "body": "万莫利万设计的这座 1960 年代体育建筑以抬高的看台基座和宽阔通道组织空间。从公共入口看层层升高的轮廓，想入场观赛可先查赛程。",
+        "manager": "国家奥林匹克体育场"
+      },
+      "km": {
+        "name": "ពហុកីឡដ្ឋានជាតិអូឡាំពិក",
+        "body": "ពហុកីឡដ្ឋានរចនាដោយលោក វណ្ណ មូលីវណ្ណ ក្នុងទសវត្សរ៍ ១៩៦០ មានជម្រាលខ្ពស់ និងច្រកធំៗ។ ពីច្រកសាធារណៈ មើលទម្រង់ជាជាន់ៗ ហើយពិនិត្យកាលវិភាគប្រកួត។",
+        "manager": "ពហុកីឡដ្ឋានជាតិអូឡាំពិក"
+      }
+    }
+  },
+  "factory-phnom-penh": {
+    "kind": "venue",
+    "area": "National Road 2, Mean Chey",
+    "locality": "Phnom Penh",
+    "photo": [
+      "/nearby/factory-phnom-penh-1.webp",
+      "https://visitcambodia.info/phnompenh?lang=en",
+      "https://visitcambodia.info/assets/fast-v5-1cdea20b1fad36-339.webp"
+    ],
+    "content": {
+      "en": {
+        "name": "Factory Phnom Penh",
+        "body": "Factory reuses an industrial compound as a creative campus. The large shed spans and circulation between buildings give workshops, community spaces and event venues very different scales.",
+        "manager": "Factory Phnom Penh"
+      },
+      "zh": {
+        "name": "金边创意工厂",
+        "body": "创意工厂把旧工业场地改成文化园区。看大跨度厂房和楼栋之间的通道如何容纳工作室、共享空间和活动场地。",
+        "manager": "金边创意工厂园区"
+      },
+      "km": {
+        "name": "ហ្វាក់តូរី ភ្នំពេញ",
+        "body": "ទីតាំងឧស្សាហកម្មចាស់ត្រូវបានកែជាមជ្ឈមណ្ឌលច្នៃប្រឌិត។ សង្កេតរោងធំ និងផ្លូវភ្ជាប់រវាងសិក្ខាសាលា កន្លែងសហគមន៍ និងសាលាកម្មវិធី។",
+        "manager": "ហ្វាក់តូរី ភ្នំពេញ"
+      }
+    }
+  },
+  "koh-pich": {
+    "kind": "public",
+    "area": "Koh Pich, Chamkar Mon",
+    "locality": "Phnom Penh",
+    "photo": [
+      "/nearby/koh-pich-1.webp",
+      "https://visitcambodia.info/phnompenh?lang=en",
+      "https://visitcambodia.info/assets/fast-v5-aea447fa2b5ae5-360.webp"
+    ],
+    "content": {
+      "en": {
+        "name": "Koh Pich (Diamond Island)",
+        "body": "Recent urban development reshaped this stretch of the Bassac. Walk a public river-edge segment and compare the skyline, engineered riverbank and bridge approaches from ground level.",
+        "manager": "Public streets and independently run venues"
+      },
+      "zh": {
+        "name": "钻石岛",
+        "body": "近年的城市开发改变了这一段巴萨克河岸。沿公共河边步道走一段，从地面观察楼群、人工堤岸和桥头的关系。",
+        "manager": "公共街区及独立经营场馆"
+      },
+      "km": {
+        "name": "កោះពេជ្រ",
+        "body": "ការអភិវឌ្ឍទីក្រុងបានផ្លាស់ប្ដូរច្រាំងទន្លេបាសាក់ត្រង់នេះ។ ដើរតាមច្រាំងសាធារណៈ ដើម្បីមើលអគារខ្ពស់ ច្រាំងទន្លេ និងច្រកស្ពាន។",
+        "manager": "ផ្លូវសាធារណៈ និងទីតាំងគ្រប់គ្រងដាច់ដោយឡែក"
+      }
+    }
+  },
+  "coconut-park": {
+    "kind": "venue",
+    "area": "Koh Pich, Chamkar Mon",
+    "locality": "Phnom Penh",
+    "photo": [
+      "/nearby/coconut-park-1.webp",
+      "https://visitcambodia.info/phnompenh?lang=en",
+      "https://visitcambodia.info/assets/fast-v5-1a59b211f2c569-359.webp"
+    ],
+    "content": {
+      "en": {
+        "name": "Coconut Park",
+        "body": "This family-oriented recreation venue is a separate stop on Koh Pich. Use the landscaped paths to orient yourself, then check the schedules and age rules for the activity your family wants.",
+        "manager": "Coconut Park"
+      },
+      "zh": {
+        "name": "椰子公园",
+        "body": "椰子公园是钻石岛上一处可单独安排的亲子休闲地。先沿园路熟悉布局，再查计划参加的项目时段和年龄规定。",
+        "manager": "椰子公园"
+      },
+      "km": {
+        "name": "សួនដូង កោះពេជ្រ",
+        "body": "សួនដូងជាកន្លែងកម្សាន្តគ្រួសារនៅកោះពេជ្រ។ ដើរតាមផ្លូវក្នុងសួនសិន រួចពិនិត្យម៉ោង និងលក្ខខណ្ឌអាយុសម្រាប់សកម្មភាពដែលចង់ចូលរួម។",
+        "manager": "សួនដូង"
+      }
+    }
+  },
+  "koh-dach": {
+    "kind": "outing",
+    "area": "Koh Dach, Chroy Changvar",
+    "locality": "Phnom Penh",
+    "photo": [
+      "/nearby/koh-dach-1.webp",
+      "https://vietnamdecouverte.com/koh-dach",
+      "https://vietnamdecouverte.com/pic/blog/6b54032a-1188-4342-966b-c5dd15f2337e.jpg"
+    ],
+    "content": {
+      "en": {
+        "name": "Koh Dach (Silk Island)",
+        "body": "Koh Dach is known for silk weaving and riverside village life. Arrange your return before setting out, visit a weaving workshop that receives visitors, and leave space for a short walk along the village lanes.",
+        "manager": "Local workshops and transport operators"
+      },
+      "zh": {
+        "name": "丝绸岛",
+        "body": "丝绸岛以织绸和河畔村落闻名。先安排返程，再探访接待游客的织绸作坊，留点时间沿村巷慢走。",
+        "manager": "当地作坊与交通经营者"
+      },
+      "km": {
+        "name": "កោះដាច់",
+        "body": "កោះដាច់ល្បីខាងត្បាញសូត្រ និងជីវិតភូមិតាមទន្លេ។ រៀបចំដំណើរត្រឡប់សិន ទស្សនាកន្លែងត្បាញដែលទទួលភ្ញៀវ ហើយដើរតាមផ្លូវភូមិ។",
+        "manager": "សិប្បកម្មក្នុងស្រុក និងអ្នកផ្ដល់សេវាដឹកជញ្ជូន"
+      }
+    }
+  },
+  "phnom-penh-safari": {
+    "kind": "venue",
+    "area": "Prek Ta Sek, Chroy Changvar",
+    "locality": "Phnom Penh",
+    "photo": [
+      "/nearby/phnom-penh-safari-1.webp",
+      "https://visitcambodia.info/phnompenh?lang=en",
+      "https://visitcambodia.info/assets/fast-v5-978bf46e45d91a-360.webp"
+    ],
+    "content": {
+      "en": {
+        "name": "Phnom Penh Safari",
+        "body": "The safari park on the northern outskirts is a separate excursion. Pick the enclosures you want to see first and use the site map to limit backtracking between animal areas.",
+        "manager": "Phnom Penh Safari"
+      },
+      "zh": {
+        "name": "金边野生动物园",
+        "body": "野生动物园在城北，适合单独安排。先选几个最想看的动物区域，再按园区图步行，减少在不同展区之间折返。",
+        "manager": "金边野生动物园"
+      },
+      "km": {
+        "name": "ភ្នំពេញ សាហ្វារី",
+        "body": "សួនសាហ្វារីនៅជាយក្រុងខាងជើង សមសម្រាប់ដំណើរដាច់ដោយឡែក។ ជ្រើសតំបន់សត្វដែលចង់មើល រួចប្រើផែនទីសួនដើម្បីកាត់បន្ថយការដើរត្រឡប់។",
+        "manager": "ភ្នំពេញ សាហ្វារី"
+      }
+    }
+  },
+  "amarak-farm": {
+    "kind": "venue",
+    "area": "Kbal Koh, Chbar Ampov",
+    "locality": "Phnom Penh",
+    "photo": [
+      "/nearby/amarak-farm-1.webp",
+      "https://visitcambodia.info/phnompenh?lang=en",
+      "https://visitcambodia.info/assets/fast-v5-77b8edc2f9e52b-359.webp"
+    ],
+    "content": {
+      "en": {
+        "name": "Amarak Farm",
+        "body": "This farm outside the busy riverside core offers a change of pace from the city. Ask which growing areas are on the visitor route and leave farm lanes clear for staff at work.",
+        "manager": "Amarak Farm"
+      },
+      "zh": {
+        "name": "阿玛拉克农场",
+        "body": "农场远离河滨中心的车流。到达后先了解哪些种植区对游客开放，经过工作通道时给农场人员留出空间。",
+        "manager": "阿玛拉克农场"
+      },
+      "km": {
+        "name": "កសិដ្ឋានអមរៈ",
+        "body": "កសិដ្ឋាននៅឆ្ងាយពីតំបន់មាត់ទន្លេដ៏មមាញឹក។ សួរថាតំបន់ដំណាំណាអាចចូលមើលបាន ហើយទុកផ្លូវការងារឱ្យបុគ្គលិកប្រើប្រាស់។",
+        "manager": "កសិដ្ឋានអមរៈ"
+      }
+    }
+  },
+  "bophana-center": {
+    "kind": "museum",
+    "area": "Street 200, Daun Penh",
+    "locality": "Phnom Penh",
+    "photo": [
+      "/nearby/bophana-center-1.webp",
+      "https://www.acmi.net.au/stories-and-ideas/acmi-and-bophana-preserving-cambodias-fragile-stories/",
+      "https://acmi-website-media-prod.s3.amazonaws.com/media/images/Vintage_projectors_on_display_at_Bophana.original.jpg"
+    ],
+    "content": {
+      "en": {
+        "name": "Bophana Audiovisual Resource Center",
+        "body": "The centre preserves Cambodian film, sound and photographic records. Look up the screenings before going and give yourself time to browse the archive by subject or period.",
+        "manager": "Bophana Center"
+      },
+      "zh": {
+        "name": "博帕纳视听资料中心",
+        "body": "中心保存柬埔寨的影像、声音与照片档案。出发前看放映安排，现场可留时间按主题或年代浏览馆藏。",
+        "manager": "博帕纳中心"
+      },
+      "km": {
+        "name": "មជ្ឈមណ្ឌលធនធានសោតទស្សន៍បុប្ផាណា",
+        "body": "មជ្ឈមណ្ឌលរក្សាភាពយន្ត សំឡេង និងរូបថតកម្ពុជា។ ពិនិត្យកម្មវិធីបញ្ចាំងមុនទៅ ហើយទុកពេលស្វែងរកឯកសារតាមប្រធានបទ ឬសម័យកាល។",
+        "manager": "មជ្ឈមណ្ឌលបុប្ផាណា"
+      }
+    }
+  },
+  "win-win-memorial": {
+    "kind": "public",
+    "area": "Ly Yong Phat Boulevard, Chroy Changvar",
+    "locality": "Phnom Penh",
+    "photo": [
+      "/nearby/win-win-memorial-1.webp",
+      "https://khmer.voanews.com/a/hun-sen-to-celebrate-his-20-years-achievement-in-building-peace-with-inauguration-of-win-win-monument/4636637.html",
+      "https://gdb.voanews.com/3E698C4C-B0AD-4B76-A367-40CDB77B2223_cx0_cy2_cw0_w1200_r1.jpg"
+    ],
+    "content": {
+      "en": {
+        "name": "Win-Win Memorial",
+        "body": "This monument commemorates the policy linked to the end of the long civil conflict. Walk around the base to read the reliefs before stepping back for a view of the tower and its plaza.",
+        "manager": "Public commemorative grounds"
+      },
+      "zh": {
+        "name": "双赢纪念碑",
+        "body": "这座纪念碑纪念与结束长期内战相关的政策。可以沿基座看浮雕叙事，再退到广场观察塔身全貌。",
+        "manager": "公共纪念场地"
+      },
+      "km": {
+        "name": "វិមានឈ្នះ ឈ្នះ",
+        "body": "វិមាននេះរំឭកនយោបាយដែលពាក់ព័ន្ធនឹងការបញ្ចប់សង្គ្រាមស៊ីវិល។ ដើរជុំវិញជើងវិមានមើលចម្លាក់ រួចថយទៅទីលានមើលទម្រង់ទាំងមូល។",
+        "manager": "ទីធ្លារំឭកសាធារណៈ"
+      }
+    }
+  },
+  "garden-city-water-park": {
+    "kind": "venue",
+    "area": "Ly Yong Phat Boulevard, Chroy Changvar",
+    "locality": "Phnom Penh",
+    "photo": [
+      "/nearby/garden-city-water-park-1.webp",
+      "https://gardencitywaterpark.com/",
+      "https://gardencitywaterpark.com/wp-content/uploads/2022/11/wavepool-1.jpg"
+    ],
+    "content": {
+      "en": {
+        "name": "Garden City Water Park",
+        "body": "This northern-suburbs water park has separate areas for slides and gentler play. Compare height rules and locker arrangements before choosing the first activity.",
+        "manager": "Garden City Water Park"
+      },
+      "zh": {
+        "name": "花园城水上乐园",
+        "body": "这座城北水上乐园将滑道与较温和的戏水区分开。选第一个项目之前，先看身高规定和储物柜安排。",
+        "manager": "花园城水上乐园"
+      },
+      "km": {
+        "name": "សួនទឹក ហ្គាឌិន ស៊ីធី",
+        "body": "សួនទឹកជាយក្រុងខាងជើងមានតំបន់ស្លាយ និងតំបន់លេងទឹកស្រាលដាច់ពីគ្នា។ ពិនិត្យលក្ខខណ្ឌកម្ពស់ និងកន្លែងដាក់ឥវ៉ាន់មុនជ្រើសសកម្មភាព។",
+        "manager": "សួនទឹក ហ្គាឌិន ស៊ីធី"
+      }
+    }
+  },
+  "phnom-oudong": {
+    "kind": "outing",
+    "area": "Oudong, Kandal",
+    "locality": "Kandal",
+    "photo": [
+      "/nearby/phnom-oudong-1.webp",
+      "https://www.getyourguide.com/en-au/phnom-penh-l273/phnom-penh-phnom-oudong-koh-chen-village-t486175/",
+      "https://cdn.getyourguide.com/img/tour/64aa296dc0fca.jpeg/145.jpg"
+    ],
+    "content": {
+      "en": {
+        "name": "Phnom Oudong",
+        "body": "Oudong was a royal capital before the seat moved to Phnom Penh. On the ridge, compare the silhouettes of the royal stupas and look back over the surrounding plain from the public terraces.",
+        "manager": "Temple and heritage site staff"
+      },
+      "zh": {
+        "name": "乌栋山",
+        "body": "王都迁往金边前曾设在乌栋。沿山脊比较各座王室佛塔的轮廓，再从开放平台回望平原。",
+        "manager": "寺院与遗产场地人员"
+      },
+      "km": {
+        "name": "ភ្នំឧដុង្គ",
+        "body": "ឧដុង្គធ្លាប់ជារាជធានី មុនផ្លាស់មកភ្នំពេញ។ នៅលើខ្នងភ្នំ ប្រៀបធៀបរូបរាងចេតិយរាជវង្ស និងមើលវាលទំនាបពីទីធ្លាសាធារណៈ។",
+        "manager": "បុគ្គលិកវត្ត និងរមណីយដ្ឋានបេតិកភណ្ឌ"
+      }
+    }
+  },
+  "tonle-bati": {
+    "kind": "outing",
+    "area": "Bati District, Takeo",
+    "locality": "Takeo",
+    "photo": [
+      "/nearby/tonle-bati-1.webp",
+      "https://www.angkor-travels.com/html/tonlebati.php",
+      "https://www.angkor-travels.com/img/TonleBatilake/img001.jpg"
+    ],
+    "content": {
+      "en": {
+        "name": "Tonle Bati and Ta Prohm Temple",
+        "body": "At Tonle Bati, the laterite ruins of Ta Prohm stand near a popular lakeside outing area. Visit the temple entrance and carved doorways first, then head to the water if you have time left.",
+        "manager": "Temple and local lakeside operators"
+      },
+      "zh": {
+        "name": "洞里巴蒂湖与塔布隆寺",
+        "body": "塔布隆寺的红土石遗迹靠近洞里巴蒂湖休闲区。先看古寺入口和有雕刻的门框，再按剩余时间去湖边。",
+        "manager": "寺庙场地与湖畔经营者"
+      },
+      "km": {
+        "name": "ទន្លេបាទី និងប្រាសាទតាព្រហ្ម",
+        "body": "ប្រាសាទតាព្រហ្មសង់ពីថ្មបាយក្រៀមនៅជិតកន្លែងកម្សាន្តមាត់ទន្លេបាទី។ មើលច្រកប្រាសាទ និងស៊ុមទ្វារឆ្លាក់សិន រួចទៅមាត់ទឹកបើមានពេល។",
+        "manager": "អ្នកថែទាំប្រាសាទ និងអ្នកផ្ដល់សេវាមាត់ទឹក"
+      }
+    }
+  },
+  "phnom-chisor": {
+    "kind": "outing",
+    "area": "Samraong District, Takeo",
+    "locality": "Takeo",
+    "photo": [
+      "/nearby/phnom-chisor-1.webp",
+      "https://www.getyourguide.com/phnom-penh-l273/phnom-chisor-tonle-bati-private-tours-from-phnom-penh-t489561/",
+      "https://cdn.getyourguide.com/img/tour/64b364c295888.jpeg/145.jpg"
+    ],
+    "content": {
+      "en": {
+        "name": "Phnom Chisor Temple",
+        "body": "The hilltop Angkor-era sanctuary looks east over the plains. Allow time for the stair climb and look at the carved sandstone elements within the laterite enclosure.",
+        "manager": "Heritage site staff"
+      },
+      "zh": {
+        "name": "奇索山寺",
+        "body": "吴哥时期的山顶寺庙向东俯瞰平原。为攀登台阶多留时间，到了围墙内再细看砂岩雕刻与红土石砌体。",
+        "manager": "遗产场地人员"
+      },
+      "km": {
+        "name": "ប្រាសាទភ្នំជីសូរ",
+        "body": "ប្រាសាទសម័យអង្គរនៅលើភ្នំបែរទៅវាលទំនាបខាងកើត។ ទុកពេលឡើងជណ្ដើរ និងមើលថ្មភក់ឆ្លាក់នៅក្នុងរបងថ្មបាយក្រៀម។",
+        "manager": "បុគ្គលិករមណីយដ្ឋានបេតិកភណ្ឌ"
+      }
+    }
+  },
+  "phnom-tamao": {
+    "kind": "outing",
+    "area": "Bati District, Takeo",
+    "locality": "Takeo",
+    "photo": [
+      "/nearby/phnom-tamao-1.webp",
+      "https://www.expedia.com/things-to-do/phnom-tamao-wildlife-center-buddha-kiri-cambodia-day-tour.a47770060.activity-details",
+      "https://mediaim.expedia.com/localexpert/47770060/ce04741c-3345-4eb2-9c42-f3cae4e54cc1.jpg"
+    ],
+    "content": {
+      "en": {
+        "name": "Phnom Tamao Wildlife Rescue Centre",
+        "body": "The centre cares for rescued wildlife in a forested site south of Phnom Penh. Choose a few areas to visit at an easy pace, stay on public paths and follow staff guidance at each enclosure.",
+        "manager": "Forestry Administration and conservation partners"
+      },
+      "zh": {
+        "name": "塔茂山野生动物救护中心",
+        "body": "救护中心位于金边以南的林地，收容获救的野生动物。选几个区域慢慢看，沿开放步道走，并遵守各围栏旁工作人员的指引。",
+        "manager": "林业管理机构及保育合作方"
+      },
+      "km": {
+        "name": "មជ្ឈមណ្ឌលសង្គ្រោះសត្វព្រៃភ្នំតាម៉ៅ",
+        "body": "មជ្ឈមណ្ឌលថែទាំសត្វព្រៃដែលបានសង្គ្រោះនៅតំបន់ព្រៃខាងត្បូងភ្នំពេញ។ ជ្រើសតំបន់ខ្លះដើម្បីទស្សនា ដើរតាមផ្លូវសាធារណៈ និងអនុវត្តតាមបុគ្គលិក។",
+        "manager": "រដ្ឋបាលព្រៃឈើ និងដៃគូអភិរក្ស"
+      }
+    }
+  },
+  "mekong-island": {
+    "kind": "outing",
+    "area": "Chroy Changvar",
+    "locality": "Phnom Penh",
+    "photo": [
+      "/nearby/mekong-island-1.webp",
+      "https://ips-cambodia.com/listing-details/land/12853-3360-sqm-land-for-sale-koh-oknha-tei-island-kandal/",
+      "https://photos.ips-cambodia.com/photos/21091616583d7ea4-DJI0145.tab.jpg"
+    ],
+    "content": {
+      "en": {
+        "name": "Koh Oknha Tei",
+        "body": "This Mekong island has village lanes and silk-weaving households. Pin Koh Oknha Tei when planning the crossing and agree on a return pickup before visiting a workshop.",
+        "manager": "Local workshops and transport operators"
+      },
+      "zh": {
+        "name": "奥克尼亚泰岛",
+        "body": "这座湄公河岛屿有村巷和家庭织绸作坊。安排渡河时搜索奥克尼亚泰岛本身，并在探访作坊前约好回程接送点。",
+        "manager": "当地作坊与交通经营者"
+      },
+      "km": {
+        "name": "កោះឧកញ៉ាតី",
+        "body": "កោះមេគង្គនេះមានផ្លូវភូមិ និងគ្រួសារត្បាញសូត្រ។ ស្វែងរកកោះឧកញ៉ាតីពេលរៀបចំឆ្លងទន្លេ និងកំណត់កន្លែងទទួលត្រឡប់មុនទស្សនាសិប្បកម្ម។",
+        "manager": "សិប្បកម្មក្នុងស្រុក និងអ្នកផ្ដល់សេវាដឹកជញ្ជូន"
+      }
+    }
+  },
+  "old-market": {
+    "kind": "market",
+    "area": "Street 13 and Street 110, Daun Penh",
+    "locality": "Phnom Penh",
+    "photo": [
+      "/nearby/old-market-1.webp",
+      "https://helloangkor.com/attractions/old-market-phsar-chas/",
+      "https://i0.wp.com/helloangkor.com/wp-content/uploads/2019/05/old-market-Phnom-Penh.jpg?fit=850%2C567&ssl=1"
+    ],
+    "content": {
+      "en": {
+        "name": "Old Market (Phsar Chas)",
+        "body": "Phsar Chas is a neighbourhood market just inland from the riverside. The produce and household stalls make a good daytime walk; note the cross street where you enter so you can return directly to the quay.",
+        "manager": "Local market administration"
+      },
+      "zh": {
+        "name": "金边老市场",
+        "body": "老市场就在河滨往里一街，是金边的街坊市场。白天可以沿蔬果和日用品摊位慢走，记下进入的横街，回程容易找回河岸。",
+        "manager": "市场管理处"
+      },
+      "km": {
+        "name": "ផ្សារចាស់",
+        "body": "ផ្សារចាស់ជាផ្សារសង្កាត់នៅខាងក្នុងពីមាត់ទន្លេ។ ដើរមើលតូបបន្លែផ្លែឈើ និងសម្ភារៈប្រើប្រាស់ពេលថ្ងៃ ហើយចាំផ្លូវចូលដើម្បីត្រឡប់ទៅមាត់ទន្លេ។",
+        "manager": "រដ្ឋបាលផ្សារ"
+      }
+    }
+  },
+  "orianussey-market": {
+    "kind": "market",
+    "area": "Street 182, Prampir Makara",
+    "locality": "Phnom Penh",
+    "photo": [
+      "/nearby/orianussey-market-1.webp",
+      "https://www.livingcambodia.asia/2019/psar-orussey-phnom-penh-mother-of-all-markets/",
+      "https://www.livingcambodia.asia/media/images/living-cambodia/entries/blog/psar-orussey-phnom-penh-mother-of-all-markets/7804/P_20190918_1339261_2e2c1905a11b934237d132aefbe743ce.jpg"
+    ],
+    "content": {
+      "en": {
+        "name": "Orussey Market",
+        "body": "Orussey is a busy multilevel trading block where wholesale activity and everyday shopping share space. Start with the street-facing stalls before using the interior stairs and keep out of delivery routes.",
+        "manager": "Local market administration"
+      },
+      "zh": {
+        "name": "乌亚西市场",
+        "body": "乌亚西市场在多层建筑内同时做批发与零售。先看沿街铺面，再走内部楼梯，避开进出货通道。",
+        "manager": "市场管理处"
+      },
+      "km": {
+        "name": "ផ្សារអូរឫស្សី",
+        "body": "ផ្សារអូរឫស្សីជាអគារជួញដូរច្រើនជាន់ មានទាំងការលក់ដុំ និងលក់រាយ។ ចាប់ផ្ដើមពីតូបមុខផ្លូវ មុនឡើងជណ្ដើរខាងក្នុង ហើយទុកផ្លូវដឹកទំនិញ។",
+        "manager": "រដ្ឋបាលផ្សារ"
+      }
+    }
+  },
+  "royal-railway-station": {
+    "kind": "exterior",
+    "area": "Monivong Boulevard, Daun Penh",
+    "locality": "Phnom Penh",
+    "photo": [
+      "/nearby/royal-railway-station-1.webp",
+      "https://www.simontoffanello.com/cambotrain",
+      "https://images.squarespace-cdn.com/content/v1/5b150983aa49a1a8a6b2a5a3/1664374297433-UXY4DVWAS18LZ5NWXRSG/phnom-penh-train-station-landmark.jpg"
+    ],
+    "content": {
+      "en": {
+        "name": "Phnom Penh Railway Station",
+        "body": "The 1930s station has a restrained modern facade and a broad arrival forecourt. Look for its symmetry from the public approach, then check Royal Railway information if continuing by train.",
+        "manager": "Royal Railway"
+      },
+      "zh": {
+        "name": "金边火车站",
+        "body": "这座 1930 年代的火车站有简洁的现代立面和宽阔前场。从公共入口观察建筑的对称布局，若计划乘车就查皇家铁路班次。",
+        "manager": "柬埔寨皇家铁路"
+      },
+      "km": {
+        "name": "ស្ថានីយរថភ្លើងភ្នំពេញ",
+        "body": "ស្ថានីយសង់ក្នុងទសវត្សរ៍ ១៩៣០ មានមុខអគារសាមញ្ញ និងទីធ្លាធំ។ មើលសមាមាត្រពីច្រកសាធារណៈ ហើយពិនិត្យកាលវិភាគផ្លូវដែកបើត្រូវជិះរថភ្លើង។",
+        "manager": "រ៉ូយ៉ាល់ រេលវេ"
+      }
+    }
+  },
+  "chroy-changvar-bridge": {
+    "kind": "public",
+    "area": "Chroy Changvar, Phnom Penh",
+    "locality": "Phnom Penh",
+    "photo": [
+      "/nearby/chroy-changvar-bridge-1.webp",
+      "https://khmer.voanews.com/amp/cambodian-japanese-friendship-bridge-to-reopen-before-khmer-new-year/4820403.html",
+      "https://gdb.voanews.com/bddad9c9-9eee-4b2b-9904-f22906d5bee0_cx0_cy10_cw0_w1080_h608_s.jpg"
+    ],
+    "content": {
+      "en": {
+        "name": "Cambodia–Japan Friendship Bridge",
+        "body": "The bridge crosses the Tonle Sap between the city and the Chroy Changvar peninsula. Look from the bank for the spans and the paired bridge next to it; the riverside gives a better view than the traffic lanes.",
+        "manager": "Public road infrastructure"
+      },
+      "zh": {
+        "name": "柬日友谊大桥",
+        "body": "大桥横跨洞里萨河，连接市中心与水净华半岛。站在河岸可以同时看见桥跨和旁边的并行桥，无需走进车流中取景。",
+        "manager": "公共道路设施"
+      },
+      "km": {
+        "name": "ស្ពានមិត្តភាពកម្ពុជា ជប៉ុន",
+        "body": "ស្ពានឆ្លងទន្លេសាបពីក្រុងទៅជ្រោយចង្វារ។ ពីច្រាំងទន្លេ អាចមើលឃើញស្ពាននេះ និងស្ពានស្របគ្នា ដោយមិនចាំបាច់ទៅលើផ្លូវរថយន្ត។",
+        "manager": "ហេដ្ឋារចនាសម្ព័ន្ធផ្លូវសាធារណៈ"
+      }
+    }
+  },
+  "wat-sarawan": {
+    "kind": "temple",
+    "area": "Daun Penh",
+    "locality": "Phnom Penh",
+    "photo": [
+      "/nearby/wat-sarawan-1.webp",
+      "https://en.wikipedia.org/wiki/Wat_Saravan",
+      "https://upload.wikimedia.org/wikipedia/commons/f/fd/Saravoan_Techo_Pagoda_%28Wat_Saravan%29.jpg"
+    ],
+    "content": {
+      "en": {
+        "name": "Wat Sarawan",
+        "body": "Wat Sarawan occupies a quieter block inland from the museum quarter. From the gate, notice how the open compound separates the worship hall from the dense streets around it.",
+        "manager": "Wat Sarawan monastic community"
+      },
+      "zh": {
+        "name": "萨拉万寺",
+        "body": "萨拉万寺位于博物馆街区往内较安静的一带。从山门观察开放庭院如何把主殿与四周密集街道隔开。",
+        "manager": "萨拉万寺僧团"
+      },
+      "km": {
+        "name": "វត្តសារាវ័ន",
+        "body": "វត្តសារាវ័នស្ថិតនៅតំបន់ស្ងប់ខាងក្នុងពីសង្កាត់សារមន្ទីរ។ ពីច្រកចូល សង្កេតទីធ្លាដែលបំបែកព្រះវិហារពីផ្លូវជុំវិញ។",
+        "manager": "សហគមន៍ព្រះសង្ឃវត្តសារាវ័ន"
+      }
+    }
+  },
+  "al-serkal-mosque": {
+    "kind": "temple",
+    "area": "Street 86, Daun Penh",
+    "locality": "Phnom Penh",
+    "photo": [
+      "/nearby/al-serkal-mosque-1.webp",
+      "https://commons.wikimedia.org/wiki/File:Al-Serkal-2015-1.JPG",
+      "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/92/Al-Serkal-2015-1.JPG/250px-Al-Serkal-2015-1.JPG"
+    ],
+    "content": {
+      "en": {
+        "name": "Al-Serkal Mosque",
+        "body": "The mosque's dome and twin minarets rise over the Boeung Kak side of Daun Penh. Start with the street view and ask mosque staff about visiting outside prayer times before going beyond the gate.",
+        "manager": "Al-Serkal Mosque community"
+      },
+      "zh": {
+        "name": "阿尔塞卡尔清真寺",
+        "body": "圆顶和两座宣礼塔高出奔阁湖一带的街道。从街边先看外观，希望进入时再向寺方询问礼拜时段以外的参观安排。",
+        "manager": "阿尔塞卡尔清真寺社群"
+      },
+      "km": {
+        "name": "វិហារឥស្លាម អាល់ស៊ែរកាល់",
+        "body": "ដំបូលមូល និងប៉មពីររបស់វិហារឥស្លាមលេចឡើងលើតំបន់បឹងកក់។ មើលពីផ្លូវសិន ហើយសួរអ្នកថែទាំអំពីការចូលក្រៅម៉ោងថ្វាយបង្គំ។",
+        "manager": "សហគមន៍វិហារឥស្លាម អាល់ស៊ែរកាល់"
+      }
+    }
+  },
+  "vattanac-capital": {
+    "kind": "exterior",
+    "area": "Monivong Boulevard, Daun Penh",
+    "locality": "Phnom Penh",
+    "photo": [
+      "/nearby/vattanac-capital-1.webp",
+      "https://ips-cambodia.com/listing-details/commercial/3061-100-1700-sqm-grade-a-offices-for-rent-wat-phnom-daun-penh-phnom-penh/",
+      "https://photos.ips-cambodia.com/photos/property/3061/2209150455bf2535-officeForRentpp-3-850x567.tab.jpg"
+    ],
+    "content": {
+      "en": {
+        "name": "Vattanac Capital",
+        "body": "The tower's sloping glass profile gives Monivong Boulevard a modern landmark. Move along the public pavement to see how the silhouette changes, then use the venue's own directory for any indoor stop.",
+        "manager": "Vattanac Capital building management"
+      },
+      "zh": {
+        "name": "安达大厦（Vattanac Capital）",
+        "body": "这座玻璃塔楼以倾斜轮廓成为莫尼旺大道的现代地标。沿公共人行道换几个角度看外形，若想顺道进楼，先查楼内商户入口。",
+        "manager": "安达大厦物业管理"
+      },
+      "km": {
+        "name": "អគារវឌ្ឍនៈ កាពីតាល",
+        "body": "អគារកញ្ចក់មានរាងទ្រេត លេចធ្លោលើមហាវិថីមុនីវង្ស។ ដើរតាមចិញ្ចើមផ្លូវមើលទម្រង់ពីមុំផ្សេងៗ ហើយពិនិត្យបញ្ជីទីតាំងបើចង់ចូល។",
+        "manager": "រដ្ឋបាលអគារវឌ្ឍនៈ កាពីតាល"
+      }
+    }
+  }
+}

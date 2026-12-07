@@ -146,6 +146,7 @@ const jsonLd = {
               { name: lang === 'zh' ? '金边王宫' : lang === 'km' ? 'ព្រះបរមរាជវាំង' : 'Royal Palace', slug: 'royal-palace' },
               { name: lang === 'zh' ? '中央市场' : lang === 'km' ? 'ផ្សារធំថ្មី' : 'Central Market', slug: 'central-market' },
             ].map((place) => <a class="rounded-2xl border border-teal-100 p-4 font-semibold text-teal-700 hover:bg-teal-50" href={`${base}nearby/${place.slug}/`}>{place.name} →</a>)}
+            <a class="rounded-2xl border border-teal-100 p-4 font-semibold text-teal-700 hover:bg-teal-50" href={`${base}nearby/`}>{editorial.nearby} →</a>
           </div>
         </section>
       )}

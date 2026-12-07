@@ -8,9 +8,18 @@ import { ogLocale, siteConfig, attraction } from '../config/site';
 interface Props {
   title?: string;
   description?: string;
+  image?: string;
+  imageAlt?: string;
+  showMarketSchema?: boolean;
 }
 
-const { title, description } = Astro.props;
+const {
+  title, description,
+  image = '/gallery/phnom-penh-night-market-1.jpg',
+  imageAlt = 'Stalls at Phnom Penh Night Market along the Riverside in Phnom Penh, Cambodia',
+  showMarketSchema = true,
+} = Astro.props;
+const socialImage = new URL(image, siteConfig.baseUrl).href;
 const lang = getLangFromUrl(Astro.url);
 const htmlLang = htmlLangAttr(lang);
 const alts = buildAlternates(Astro.url.pathname);
@@ -95,12 +104,11 @@ const jsonLd = {
     <meta property="og:type" content="website" />
     <meta property="og:url" content={canonical} />
     <meta property="og:locale" content={ogLocale[lang] ?? lang} />
-    <meta property="og:image" content={`${siteConfig.baseUrl}/gallery/phnom-penh-night-market-1.jpg`} />
-    <meta property="og:image:alt" content="Stalls at Phnom Penh Night Market along the Riverside in Phnom Penh, Cambodia" />
-    <meta property="og:image:width" content="1200" />
-    <meta property="og:image:height" content="630" />
+    <meta property="og:image" content={socialImage} />
+    <meta property="og:image:alt" content={imageAlt} />
+    {showMarketSchema && <><meta property="og:image:width" content="1200" /><meta property="og:image:height" content="630" /></>}
     <meta name="twitter:card" content="summary_large_image" />
-    <meta name="twitter:image" content={`${siteConfig.baseUrl}/gallery/phnom-penh-night-market-1.jpg`} />
+    <meta name="twitter:image" content={socialImage} />
 
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -109,7 +117,7 @@ const jsonLd = {
       rel="stylesheet"
     />
 
-    <script type="application/ld+json" is:inline set:html={JSON.stringify(jsonLd)}></script>
+    {showMarketSchema && <script type="application/ld+json" is:inline set:html={JSON.stringify(jsonLd)}></script>}
 
     <!-- Google tag (gtag.js) -->
     <script async src="https://www.googletagmanager.com/gtag/js?id=G-HXM22WWPKP"></script>
