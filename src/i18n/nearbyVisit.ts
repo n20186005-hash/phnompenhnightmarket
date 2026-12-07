@@ -32,3 +32,42 @@ const km: typeof en = {
 export const nearbyVisit = { en, zh, km };
 export type VisitType = keyof typeof en;
 export type PlaceLanguage = keyof typeof nearbyVisit;
+
+export const visitDetailLabels = {
+  en: {
+    about: (name: string) => `About ${name}`,
+    manager: 'Site management', tips: 'Planning your visit', highlights: 'What to look for',
+    arrive: 'Where should I get off or start walking?', next: 'Where can I go afterward?',
+    maps: (name: string) => `Directions to ${name}`,
+    pair: (name: string) => `See the guide to ${name} for onward travel, opening details and a separate map.`,
+    public: 'Use the public approaches and follow local signs during ceremonies, events or road works.',
+    outing: 'Follow the visitor route at the site. Arrange drivers, boats or independently run visits directly with local providers.',
+    temple: 'The place of worship takes its own decisions on visitor access. Follow the guidance at the gate and allow space for worship.',
+    market: 'Individual vendors handle their own hours and sales. Use the visitor entrances and keep delivery lanes clear.',
+    managed: (name: string) => `Managed or operated by ${name}.`,
+  },
+  zh: {
+    about: (name: string) => `关于${name}`,
+    manager: '管理主体', tips: '游览建议', highlights: '特色与观察重点',
+    arrive: '从哪里下车或开始步行？', next: '参观完可以接着去哪？',
+    maps: (name: string) => `导航至${name}`,
+    pair: (name: string) => `接着可安排${name}。下一站的交通、开放安排和地图可在专页查看。`,
+    public: '这里的参观范围以开放的公共通道为主。遇仪式、活动或道路施工，按现场标识通行。',
+    outing: '景点内按现场开放路线参观，车辆、渡船或作坊参观分别向当地经营方安排。',
+    temple: '寺方安排日常宗教活动和开放范围。到门口先看访客指引，给宗教活动留出空间。',
+    market: '各摊商自行安排营业和销售。走游客入口，把装卸通道留给经营者。',
+    managed: (name: string) => `这里由${name}负责管理或运营。`,
+  },
+  km: {
+    about: (name: string) => `អំពី ${name}`,
+    manager: 'អ្នកគ្រប់គ្រងទីតាំង', tips: 'ការរៀបចំដំណើរទស្សនា', highlights: 'ចំណុចគួរសង្កេត',
+    arrive: 'គួរចុះពីយាន ឬចាប់ផ្ដើមដើរនៅឯណា?', next: 'អាចទៅកន្លែងណាបន្តទៀត?',
+    maps: (name: string) => `ផ្លូវទៅ ${name}`,
+    pair: (name: string) => `អាចទៅ ${name} បន្ត។ មើលមគ្គុទ្ទេសក៍ទីតាំងនោះសម្រាប់ការធ្វើដំណើរ ម៉ោងបើក និងផែនទី។`,
+    public: 'ប្រើច្រកសាធារណៈ ហើយតាមស្លាកពេលមានពិធី កម្មវិធី ឬការដ្ឋានផ្លូវ។',
+    outing: 'ដើរតាមផ្លូវទស្សនាបើកចំហ។ សម្រាប់យាន សាឡាង ឬសិប្បកម្ម សូមរៀបចំផ្ទាល់ជាមួយអ្នកផ្ដល់សេវាក្នុងស្រុក។',
+    temple: 'អ្នកថែទាំកំណត់កម្មវិធីសាសនា និងតំបន់ចូលទស្សនា។ អានស្លាកនៅច្រក ហើយទុកកន្លែងសម្រាប់ពិធី។',
+    market: 'អ្នកលក់នីមួយៗរៀបចំម៉ោង និងការលក់។ ប្រើច្រកសម្រាប់ភ្ញៀវ ហើយទុកផ្លូវដឹកទំនិញ។',
+    managed: (name: string) => `ទីតាំងនេះគ្រប់គ្រង ឬដំណើរការដោយ ${name}។`,
+  },
+};

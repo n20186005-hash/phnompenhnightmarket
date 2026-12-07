@@ -19,6 +19,9 @@ export const nearbyVerified: Record<string, Record<string, VisitorInformation>> 
 };
 
 export const nearbyReferences: Record<string, string> = {
+  'post-office': 'https://cambodiamuseum.info/en_information_visitors/streetscapes.html',
+  'royal-railway-station': 'https://cambodiamuseum.info/en_information_visitors/streetscapes.html',
+  'chaktomuk-hall': 'https://www.tourismcambodia.com/travelguides/provinces/phnom-penh/what-to-see/327_chaktomuk-conference-hall.htm',
   'bophana-center': 'https://bophana.org/',
   'garden-city-water-park': 'https://gardencitywaterpark.com/',
   'phnom-tamao': 'https://www.wildlifealliance.org/phnom-tamao-wildlife-rescue-center/',

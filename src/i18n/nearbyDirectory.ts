@@ -1,10 +1,21 @@
 import { nearbyPlaces, nearbySlugs, nearbyTranslations } from './nearbyPlaces';
 import { nearbyReferences, nearbyVerified } from './nearbyVerified';
 import newPlaces from './nearbyNew.json';
-import { nearbyVisit, type PlaceLanguage, type VisitType } from './nearbyVisit';
+import { visitDetailLabels, nearbyVisit, type PlaceLanguage, type VisitType } from './nearbyVisit';
 
 export const placeSlugs = [...nearbySlugs, ...Object.keys(newPlaces)];
-const entries: Record<string, (typeof newPlaces)[keyof typeof newPlaces]> = newPlaces;
+interface PlaceEntry {
+  kind: string;
+  area: string;
+  locality: string;
+  photo: string[];
+  nextStop: string;
+  extraPhoto?: { path: string; source: string; caption: Record<PlaceLanguage, string> };
+  content: Record<PlaceLanguage, {
+    name: string; body: string; manager: string; transport: string; look: string; photoTip: string;
+  }>;
+}
+const entries: Record<string, PlaceEntry> = newPlaces;
 
 const visitLabels = {
   en: { walk: 'From the night market, use the place link below to find the visitor entrance. Follow pavements and marked crossings, or use a tuk-tuk if crossing town.', drive: 'Arrange a tuk-tuk or a car from the night market area. Save the exact destination and agree on the return pickup before setting out.', photo: 'Photo source', location: 'Address / area', review: 'See ratings and reviews on Google Maps', name: 'Place', region: 'Cambodia', stay: 'Stay near the night market if this is one stop on a longer Phnom Penh visit. Arrange return transport before leaving for an outlying site.' },
@@ -15,26 +26,43 @@ const visitLabels = {
 export function getPlace(slug: string, locale: string) {
   const lang = locale as PlaceLanguage;
   const labels = visitLabels[lang];
+  const detail = visitDetailLabels[lang];
   const entry = entries[slug];
   const verified = nearbyVerified[slug]?.[lang];
   if (!entry) {
     return {
       ...nearbyPlaces[slug], ...nearbyTranslations[lang]?.[slug],
       pictures: [1, 2].map((n) => `/nearby/${slug}-${n}.jpg`),
-      locality: 'Phnom Penh', labels, transport: labels.walk, added: false, photoSource: null,
+      locality: 'Phnom Penh', labels, detail, transport: labels.walk, added: false, photoSource: null,
     };
   }
-  const { content, locality, kind, area, photo } = entry;
+  const { content, locality, kind, area, photo, extraPhoto } = entry;
   const local = content[lang];
-  const [type, hours, price, duration, route, tips] = nearbyVisit[lang][kind as VisitType];
-  const query = `${content.en.name}, ${area}, Cambodia`;
+  const [type, hours, price, duration, , tips] = nearbyVisit[lang][kind as VisitType];
+  const mapNames: Record<string, string> = {
+    'old-market': 'Phsar Chas Old Market',
+    'wat-sarawan': 'Saravoan Techo Pagoda Wat Saravan',
+    'tonle-bati': 'Ta Prohm Temple Tonle Bati',
+    'chroy-changvar-bridge': 'Cambodia Japan Friendship Bridge Chroy Changvar I',
+    'royal-railway-station': 'Phnom Penh Railway Station Royal Railway',
+    'mekong-island': 'Koh Oknha Tei',
+    'koh-dach': 'Koh Dach Silk Island',
+  };
+  const destination = [mapNames[slug] ?? content.en.name, area, locality, 'Cambodia']
+    .filter((part, i, parts) => i !== 2 || !parts[1].includes(part)).join(', ');
+  const encodedDestination = encodeURIComponent(destination);
+  const management = kind === 'public' || kind === 'outing' || kind === 'temple' || kind === 'market'
+    ? detail[kind] : null;
+  const transport = verified?.transport ?? local.transport;
   return {
     ...local, type, duration, address: `${area}, ${labels.region}`, locality,
-    map: `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(query)}`,
-    history: local.body, route: [route], tips, photos: tips, stay: labels.stay,
+    map: `https://www.google.com/maps/search/?api=1&query=${encodedDestination}`,
+    directions: `https://www.google.com/maps/dir/?api=1&destination=${encodedDestination}`,
+    history: local.body, architecture: local.look, route: [transport, local.look, local.photoTip],
+    tips, photos: local.photoTip, stay: labels.stay, transport, management, detail, nextStop: entry.nextStop,
     source: verified?.source ?? nearbyReferences[slug] ?? photo?.[1],
-    pictures: photo ? [photo[0]] : [], photoSource: photo?.[1], added: true, labels,
-    transport: verified?.transport ?? (kind === 'outing' || locality !== 'Phnom Penh' || ['venue', 'memorial'].includes(kind) ? labels.drive : labels.walk),
+    pictures: extraPhoto ? [photo[0], extraPhoto.path] : [photo[0]],
+    extraCaption: extraPhoto?.caption[lang], extraSource: extraPhoto?.source, photoSource: photo?.[1], added: true, labels,
     hours: verified?.hours ?? hours,
     price: verified?.price ?? price,
   };

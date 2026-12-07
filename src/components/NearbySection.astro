@@ -1,5 +1,6 @@
 ---
 import { getI18n } from '../i18n/ui';
+import { getPlace } from '../i18n/nearbyDirectory';
 import { nearbySlugs, nearbyPlaces, nearbyTranslations } from '../i18n/nearbyPlaces';
 const { messages, lang } = getI18n(Astro.url);
 const n = messages.nearby;
@@ -14,6 +15,8 @@ const maps = [
   'https://www.google.com/maps/search/?api=1&query=Royal+Palace+Phnom+Penh+Cambodia',
   'https://www.google.com/maps/search/?api=1&query=Central+Market+Phnom+Penh+Cambodia',
 ];
+const featured = ['old-market', 'sosoro', 'wat-botum'].map((slug) => ({ slug, ...getPlace(slug, lang) }));
+const featuredTitle = lang === 'zh' ? '从夜市出发的周边游览' : lang === 'km' ? 'កន្លែងដើរលេងចេញពីផ្សាររាត្រី' : 'Places to visit from the night market';
 const mapLabel = lang === 'zh' ? '查看该地点地图' : lang === 'km' ? 'មើលផែនទីទីតាំងនេះ' : 'View this place on Maps';
 const guideLabel = lang === 'zh' ? '继续探索周边与夜游指南' : lang === 'km' ? 'អានមគ្គុទ្ទេសក៍ក្បែរៗ និងពេលល្ងាច' : 'Explore nearby and evening guides';
 ---
@@ -49,6 +52,12 @@ const guideLabel = lang === 'zh' ? '继续探索周边与夜游指南' : lang ==
       ))}
     </div>
     <a class="mt-4 inline-flex font-semibold text-teal-700 underline" href={`${prefix}nearby/`}>{lang === 'zh' ? '查看金边全部周边景点' : lang === 'km' ? 'មើលកន្លែងទេសចរណ៍ជុំវិញភ្នំពេញទាំងអស់' : 'View all nearby attractions'} →</a>
+  </div>
+  <div class="mt-8">
+    <h3 class="text-xl font-bold text-gray-900">{featuredTitle}</h3>
+    <ul class="mt-4 grid gap-4 md:grid-cols-3">
+      {featured.map((p) => <li><a href={`${prefix}nearby/${p.slug}/`} class="block rounded-2xl border border-teal-100 bg-white p-5 font-semibold text-teal-700 hover:border-teal-300 hover:shadow-md">{p.name} →</a></li>)}
+    </ul>
   </div>
   <div class="mt-6 rounded-2xl border border-teal-200 bg-teal-50 p-5">
     <h3 class="font-semibold text-gray-900">{guideLabel}</h3>

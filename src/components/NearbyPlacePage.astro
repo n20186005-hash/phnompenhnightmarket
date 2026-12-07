@@ -11,6 +11,7 @@ const t = nearbyCopy[lang];
 const prefix = lang === 'km' ? '/' : `/${lang}/`;
 const position = placeSlugs.indexOf(slug);
 const other = [...placeSlugs.slice(position + 1), ...placeSlugs.slice(0, position)].slice(0, 6);
+const next = p.nextStop ? getPlace(p.nextStop, lang) : undefined;
 const pictures: string[] = p.pictures;
 const canonical = `${siteConfig.baseUrl}${prefix}nearby/${slug}/`;
 const placeLd = {
@@ -30,20 +31,22 @@ const practicalQuestions = lang === 'zh'
   : lang === 'km'
     ? ['ថ្លៃចូលគិតដូចម្តេច?', 'គួរប្រុងប្រយ័ត្នអ្វីពេលថតរូប?']
     : ['How does admission work?', 'What should I know before taking photos?'];
-const faqs = [...t.faqItems, ...practicalQuestions];
-const answers = [p.duration, p.hours, t.answers[2], p.price, p.photos];
+const faqs = next ? [...t.faqItems.slice(0, 2), ...practicalQuestions, p.detail.arrive, p.detail.next] : [...t.faqItems, ...practicalQuestions];
+const answers = next
+  ? [p.duration, p.hours, p.price, p.photos, p.transport, p.detail.pair(next.name)]
+  : [p.duration, p.hours, t.answers[2], p.price, p.photos];
 const sections = [
-  [t.history, p.history], [t.architecture, p.architecture], [t.experience, p.experience],
-  [t.tips, p.tips], [t.photography, p.photos], [t.accommodation, p.stay],
+  [t.history, p.history], [p.added ? p.detail.highlights : t.architecture, p.architecture], [t.experience, p.experience],
+  [p.added ? p.detail.tips : t.tips, p.tips], [t.photography, p.photos], [t.accommodation, p.stay],
 ];
 ---
 <article class="mx-auto max-w-4xl px-4 py-12">
   <nav class="mb-6 text-sm text-teal-700"><a href={prefix}>{lang === 'zh' ? '首页' : lang === 'km' ? 'ទំព័រដើម' : 'Home'}</a> / <a href={`${prefix}nearby/`}>{t.back}</a> / {p.name}</nav>
-  <p class="font-semibold text-teal-700">{p.address}</p>
+
   <h1 class="mt-2 text-4xl font-extrabold text-gray-900">{p.name}</h1>
-  <p class="mt-4 text-lg leading-8 text-gray-600">{p.added ? p.type : t.subtitle}</p>
+  {!p.added && <p class="mt-4 text-lg leading-8 text-gray-600">{t.subtitle}</p>}
   <div class="mt-5 flex flex-wrap gap-2 text-sm"><span class="rounded-full bg-teal-50 px-3 py-2">{p.type}</span><span class="rounded-full bg-amber-50 px-3 py-2">{p.hours}</span></div>
-  <a href={p.map} target="_blank" rel="noopener noreferrer" class="mt-6 inline-flex rounded-full bg-teal-700 px-5 py-3 font-semibold text-white hover:bg-teal-800">🗺️ {t.maps} ↗</a>
+  <a href={p.directions ?? p.map} target="_blank" rel="noopener noreferrer" class="mt-6 inline-flex rounded-full bg-teal-700 px-5 py-3 font-semibold text-white hover:bg-teal-800">🗺️ {p.detail.maps(p.name)} ↗</a>
   <p class="mt-3 text-sm text-gray-500">{p.address}</p>
   {pictures[0] && <figure class="mt-7 overflow-hidden rounded-3xl bg-gray-100">
     <img src={pictures[0]} alt={photoNames[lang][slug]?.[0] ?? p.name} class="aspect-[16/9] w-full object-cover" loading="eager" width="1600" height="900" />
@@ -51,8 +54,12 @@ const sections = [
   </figure>}
 
   <section class="mt-9 rounded-3xl border border-amber-200 bg-amber-50 p-6">
-    <h2 class="text-2xl font-bold text-gray-900">{t.management}</h2>
-    <p class="mt-4 leading-8 text-gray-700">{p.manager}</p>
+    <h2 class="text-2xl font-bold text-gray-900">{p.detail.about(p.name)}</h2>
+    {p.added ? <>
+      <p class="mt-4 leading-8 text-gray-700">{p.history}</p>
+      <h3 class="mt-4 font-bold text-gray-900">{p.detail.manager}</h3>
+      <p class="mt-1 leading-8 text-gray-700">{p.management ? <>{p.manager}<br />{p.management}</> : p.detail.managed(p.manager)}</p>
+    </> : <p class="mt-4 leading-8 text-gray-700">{p.manager}</p>}
   </section>
   <section class="mt-10 rounded-3xl bg-gray-50 p-6">
     <h2 class="text-2xl font-bold text-gray-900">{t.essentials}</h2>
@@ -61,13 +68,15 @@ const sections = [
     </dl>
   </section>
   <div class="mt-10 space-y-9">
-    {sections.slice(0,3).filter(([, body]) => body).map(([heading,body]) => <section><h2 class="text-2xl font-bold text-gray-900">{heading}</h2><p class="mt-3 leading-8 text-gray-600">{body}</p></section>)}
-    {pictures[1] && <figure class="overflow-hidden rounded-3xl bg-gray-100"><img src={pictures[1]} alt={photoNames[lang][slug]?.[1] ?? p.name} class="aspect-[16/9] w-full object-cover" loading="lazy" width="1600" height="900" /><figcaption class="p-3 text-sm text-gray-600">{photoNames[lang][slug]?.[1] ?? p.name}</figcaption></figure>}
-    <section><h2 class="text-2xl font-bold text-gray-900">{t.itinerary}</h2><ol class="mt-4 space-y-3">{p.route.map((step: string, i: number) => <li class="flex items-center gap-4 rounded-2xl bg-teal-50 p-4"><span class="grid h-9 w-9 shrink-0 place-items-center rounded-full bg-teal-700 font-bold text-white">{i+1}</span><span class="text-gray-700">{step}</span></li>)}</ol></section>
+    {sections.slice(p.added ? 1 : 0,3).filter(([, body]) => body).map(([heading,body]) => <section><h2 class="text-2xl font-bold text-gray-900">{heading}</h2><p class="mt-3 leading-8 text-gray-600">{body}</p></section>)}
+    {pictures[1] && <figure class="overflow-hidden rounded-3xl bg-gray-100"><img src={pictures[1]} alt={p.extraCaption ?? photoNames[lang][slug]?.[1] ?? p.name} class="aspect-[16/9] w-full object-cover" loading="lazy" width="1600" height="900" /><figcaption class="p-3 text-sm text-gray-600">{p.extraCaption ?? photoNames[lang][slug]?.[1] ?? p.name}{p.extraSource && <> · <a href={p.extraSource} class="underline">{p.labels.photo}</a></>}</figcaption></figure>}
+    <section><h2 class="text-2xl font-bold text-gray-900">{t.itinerary}</h2><ol class="mt-4 space-y-3">{p.route.map((step: string, i: number) => <li class="flex items-center gap-4 rounded-2xl bg-teal-50 p-4"><span class="grid h-9 w-9 shrink-0 place-items-center rounded-full bg-teal-700 font-bold text-white">{i+1}</span><span class="text-gray-700">{step}</span></li>)}
+      {next && <li class="flex items-center gap-4 rounded-2xl bg-teal-50 p-4"><span class="grid h-9 w-9 shrink-0 place-items-center rounded-full bg-teal-700 font-bold text-white">{p.route.length + 1}</span><a class="font-semibold text-teal-700 underline" href={`${prefix}nearby/${p.nextStop}/`}>{next.name} →</a></li>}
+    </ol></section>
     {sections.slice(3).map(([heading,body]) => <section><h2 class="text-2xl font-bold text-gray-900">{heading}</h2><p class="mt-3 leading-8 text-gray-600">{body}</p></section>)}
     <section><h2 class="text-2xl font-bold text-gray-900">{t.access}</h2><p class="mt-3 leading-8 text-gray-600">{p.transport}</p>{!p.added && <p class="mt-3 leading-8 text-gray-600">{t.accessText}</p>}<a href={p.map} class="mt-4 inline-block font-semibold text-teal-700 underline" target="_blank" rel="noopener noreferrer">{t.maps} ↗</a><p class="mt-2 text-gray-600">{p.address}</p></section>
     <section><h2 class="text-2xl font-bold text-gray-900">{t.reviews}</h2><a href={p.map} target="_blank" rel="noopener noreferrer" class="mt-3 inline-block font-semibold text-teal-700 underline">{p.labels.review} ↗</a></section>
-    <section class="rounded-2xl bg-gray-50 p-5"><h2 class="text-2xl font-bold text-gray-900">{t.faq}</h2><div class="mt-3 space-y-3">{faqs.map((q: string, i: number) => <details class="rounded-xl bg-white p-4"><summary class="cursor-pointer font-semibold">{q}</summary><p class="mt-2 text-gray-600">{answers[i]}</p></details>)}</div></section>
+    <section class="rounded-2xl bg-gray-50 p-5"><h2 class="text-2xl font-bold text-gray-900">{t.faq}</h2><div class="mt-3 space-y-3">{faqs.map((q: string, i: number) => <details class="rounded-xl bg-white p-4"><summary class="cursor-pointer font-semibold">{q}</summary><p class="mt-2 text-gray-600">{answers[i]}</p>{next && i === faqs.length - 1 && <a class="mt-2 inline-block font-semibold text-teal-700 underline" href={`${prefix}nearby/${p.nextStop}/`}>{next.name} →</a>}</details>)}</div></section>
   </div>
   {p.source && p.source !== p.photoSource && <a class="mt-4 block text-sm text-teal-700 underline" href={p.source} target="_blank" rel="noopener noreferrer">{t.source} ↗</a>}
   <div class="mt-10"><h2 class="text-2xl font-bold text-gray-900">{t.back}</h2><div class="mt-4 grid gap-3 sm:grid-cols-2">{other.map((slug: string) => <a class="rounded-2xl border border-teal-100 p-4 font-semibold text-teal-700 hover:bg-teal-50" href={`${prefix}nearby/${slug}/`}>{getPlace(slug, lang).name} →</a>)}<a class="rounded-2xl border border-teal-100 p-4 font-semibold text-teal-700 hover:bg-teal-50" href={`${prefix}nearby/`}>{t.back} →</a><a class="rounded-2xl border border-teal-100 p-4 font-semibold text-teal-700 hover:bg-teal-50" href={`${prefix}riverside/`}>{lang === 'zh' ? '河滨夜市攻略' : lang === 'km' ? 'មគ្គុទ្ទេសក៍មាត់ទន្លេ' : 'Night market riverside guide'} →</a></div></div>
