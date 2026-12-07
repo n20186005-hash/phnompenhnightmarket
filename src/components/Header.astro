@@ -1,9 +1,10 @@
 ---
-import { getLangFromUrl, getI18n, langOrder } from '../i18n/ui';
+import { getI18n, langOrder, buildAlternates, localeLabels } from '../i18n/ui';
 import { languages } from '../i18n/ui';
 
-const lang = getLangFromUrl(Astro.url);
-const { messages } = getI18n(Astro.url);
+const { lang, messages } = getI18n(Astro.url);
+const labels = localeLabels[lang];
+const alternates = buildAlternates(Astro.url.pathname);
 
 const navItems = [
   { key: 'overview', href: '#overview' },
@@ -33,7 +34,7 @@ const siteName = messages.header.siteName;
       <span class="text-sm leading-tight sm:text-base">{siteName}</span>
     </a>
 
-    <nav class="hidden items-center gap-1 md:flex" aria-label="Primary">
+    <nav class="hidden items-center gap-1 md:flex" aria-label={labels.primary}>
       {
         navItems.map((item) => (
           <a
@@ -51,12 +52,13 @@ const siteName = messages.header.siteName;
         {
           langOrder.map((l) => (
             <a
-              href={langHrefs[l]}
+              href={new URL(alternates[l]).pathname}
               class:list={[
                 'rounded-md px-2 py-1 transition',
                 l === lang ? 'bg-teal-700 text-white' : 'text-gray-600 hover:text-teal-700',
               ]}
               hreflang={l}
+              lang={l}
               aria-current={l === lang ? 'true' : undefined}
             >
               {languages[l]}
@@ -68,7 +70,7 @@ const siteName = messages.header.siteName;
       <button
         id="menu-toggle"
         class="ml-1 grid h-9 w-9 place-items-center rounded-lg text-gray-700 hover:bg-orange-50 md:hidden"
-        aria-label="Menu"
+        aria-label={labels.menu}
         aria-expanded="false"
       >
         <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor" class="h-5 w-5">
@@ -78,7 +80,7 @@ const siteName = messages.header.siteName;
     </div>
   </div>
 
-  <nav id="mobile-menu" class="hidden border-t border-black/5 bg-white md:hidden" aria-label="Mobile">
+  <nav id="mobile-menu" class="hidden border-t border-black/5 bg-white md:hidden" aria-label={labels.mobile}>
     <div class="mx-auto flex max-w-6xl flex-col px-4 py-2">
       {
         navItems.map((item) => (

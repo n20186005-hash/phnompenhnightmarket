@@ -441,7 +441,7 @@
   },
   "map": {
     "title": "位置与地图",
-    "caption": "金边夜市 · Preah Sisowath Quay, Phnom Penh, Cambodia",
+    "caption": "金边夜市 · 柬埔寨金边，西索瓦河滨大道",
     "guidance": "定位提示：金边夜市位于 Preah Sisowath Quay 与 106 街交汇处，紧邻洞里萨河客运码头。"
   },
   "gallery": {
@@ -795,7 +795,7 @@
         {
           "heading": "位置与地图",
           "paragraphs": [
-            "地址：Preah Sisowath Quay, Phnom Penh, Cambodia（Plus Code HWFG+JV8），紧邻 Tonle Sap 客运码头。",
+            "地址：柬埔寨金边，西索瓦河滨大道（Plus Code HWFG+JV8），紧邻 洞里萨河客运码头。",
             "夜市没有单一大门——摊位沿河滨步道排开，从 106 街到 108 街之间的任意入口都能直接进入。"
           ]
         },

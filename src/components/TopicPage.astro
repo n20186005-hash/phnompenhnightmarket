@@ -1,5 +1,5 @@
 ---
-import { getLangFromUrl, getI18n, buildAlternates } from '../i18n/ui';
+import { getLangFromUrl, getI18n, buildAlternates, localeLabels } from '../i18n/ui';
 import { siteConfig } from '../config/site';
 import { extraGuides, extraGuideSlugs } from '../i18n/extraGuides';
 import { attraction } from '../config/site';
@@ -12,6 +12,7 @@ interface Props {
 const { topic } = Astro.props;
 const lang = getLangFromUrl(Astro.url);
 const { messages } = getI18n(Astro.url);
+const labels = localeLabels[lang];
 const tp = messages.topics[topic] ?? extraGuides[lang]?.[topic];
 if (!tp) throw new Error(`Unknown topic: ${topic}`);
 
@@ -59,7 +60,7 @@ const jsonLd = {
 ---
 
 <section class="mx-auto max-w-3xl px-4 py-12">
-  <nav aria-label="Breadcrumb" class="mb-6 text-sm text-gray-500">
+  <nav aria-label={labels.breadcrumb} class="mb-6 text-sm text-gray-500">
     {
       crumbs.map((c, i) => (
         <span>
@@ -87,7 +88,7 @@ const jsonLd = {
     <>
       <a class="mt-5 inline-flex rounded-full bg-teal-700 px-5 py-3 font-semibold text-white hover:bg-teal-800" href={attraction.mapsUrl} target="_blank" rel="noopener noreferrer">🗺️ {editorial.map} ↗</a>
       <figure class="mt-7 overflow-hidden rounded-3xl">
-        <img src={photos[0]} alt={`Phnom Penh Night Market at Sisowath Quay – ${tp.nav}`} class="aspect-[16/8] w-full object-cover" loading="eager" />
+        <img src={photos[0]} alt={`${labels.marketPhoto} · ${tp.nav}`} class="aspect-[16/8] w-full object-cover" loading="eager" />
       </figure>
       <section class="mt-8 rounded-3xl border border-amber-200 bg-amber-50 p-6" aria-label={editorial.about}>
         <h2 class="text-2xl font-bold text-gray-900">{editorial.about}</h2>
@@ -134,7 +135,7 @@ const jsonLd = {
       <section><h2 class="text-2xl font-bold text-gray-900">{editorial.arrival}</h2><p class="mt-3 leading-8 text-gray-600">{editorial.arrivalText}</p></section>
       <section><h2 class="text-2xl font-bold text-gray-900">{editorial.etiquette}</h2><p class="mt-3 leading-8 text-gray-600">{editorial.etiquetteText}</p></section>
       <section><h2 class="text-2xl font-bold text-gray-900">{editorial.photography}</h2><p class="mt-3 leading-8 text-gray-600">{editorial.photographyText}</p></section>
-      <section class="grid gap-4 sm:grid-cols-2">{photos.slice(1).map((photo: string, i: number) => <figure class="overflow-hidden rounded-2xl bg-gray-100"><img src={photo} alt={`${tp.nav} – Phnom Penh Night Market scene ${i + 2}`} class="aspect-[4/3] w-full object-cover" loading="lazy" /></figure>)}</section>
+      <section class="grid gap-4 sm:grid-cols-2">{photos.slice(1).map((photo: string, i: number) => <figure class="overflow-hidden rounded-2xl bg-gray-100"><img src={photo} alt={`${tp.nav} · ${labels.marketPhoto} (${i + 2})`} class="aspect-[4/3] w-full object-cover" loading="lazy" /></figure>)}</section>
       <section><h2 class="text-2xl font-bold text-gray-900">{editorial.stay}</h2><p class="mt-3 leading-8 text-gray-600">{editorial.stayText}</p></section>
       <section><h2 class="text-2xl font-bold text-gray-900">{editorial.reviews}</h2><p class="mt-3 leading-8 text-gray-600">{editorial.reviewsText}</p></section>
       {topic === 'riverside' && (
@@ -194,7 +195,7 @@ const jsonLd = {
     <a class="font-semibold text-teal-700 underline" href={attraction.mapsUrl} target="_blank" rel="noopener noreferrer">
       {lang === 'zh' ? '查看金边夜市专属地图' : lang === 'km' ? 'មើលទីតាំងផ្សាររាត្រីក្នុងផែនទី' : 'Open the exact night market map'} ↗
     </a>
-    <span class="ml-2">{attraction.address}</span>
+    <span class="ml-2">{labels.marketAddress}</span>
   </p>
 </section>
 

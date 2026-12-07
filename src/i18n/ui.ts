@@ -15,6 +15,12 @@ export const languages: Record<string, string> = {
 // Order shown in the language switcher (default first).
 export const langOrder: string[] = ['km', 'en', 'zh'];
 
+export const localeLabels: Record<string, { primary: string; menu: string; mobile: string; breadcrumb: string; marketPhoto: string; marketAddress: string }> = {
+  en: { primary: 'Primary navigation', menu: 'Menu', mobile: 'Mobile navigation', breadcrumb: 'Breadcrumb', marketPhoto: 'Phnom Penh Night Market stalls along the riverside', marketAddress: 'Preah Sisowath Quay, Phnom Penh, Cambodia' },
+  zh: { primary: '主导航', menu: '菜单', mobile: '移动端导航', breadcrumb: '页面路径', marketPhoto: '金边河滨夜市的摊位', marketAddress: '柬埔寨金边，西索瓦河滨大道' },
+  km: { primary: 'ម៉ឺនុយចម្បង', menu: 'ម៉ឺនុយ', mobile: 'ម៉ឺនុយទូរសព្ទ', breadcrumb: 'ផ្លូវរុករកទំព័រ', marketPhoto: 'តូបនៅផ្សាររាត្រីភ្នំពេញតាមមាត់ទន្លេ', marketAddress: 'វិថីព្រះស៊ីសុវត្ថិ រាជធានីភ្នំពេញ ប្រទេសកម្ពុជា' },
+};
+
 const ui: Record<string, any> = { km, en, zh };
 
 export function getLangFromUrl(url: URL): string {
