@@ -1,0 +1,362 @@
+{
+  "wat-phnom": {
+    "en": "Leave the hilltop for the start of the walk while the stairs are cooler. Allow a pause under the trees before heading to the old post-office square.",
+    "zh": "把登塔山放在行程开头，台阶较凉爽。下山前在树荫停一会儿，再去邮政广场。",
+    "km": "ឡើងវត្តភ្នំនៅដើមដំណើរ ពេលជណ្ដើរត្រជាក់ជាង។ សម្រាកក្រោមដើមឈើមុនទៅទីលានប្រៃសណីយ៍។",
+    "addresses": {
+      "zh": "塔山路，隆边区",
+      "km": "ផ្លូវវត្តភ្នំ ខណ្ឌដូនពេញ"
+    }
+  },
+  "royal-palace": {
+    "en": "Put the palace first in a day of sightseeing. Check the ticket point before joining the entrance queue and keep the museum as a separate stop.",
+    "zh": "把王宫排在当天第一站。排队前辨认售票处，国家博物馆另留一段时间。",
+    "km": "ដាក់ព្រះបរមរាជវាំងជាចំណតដំបូង។ រកកន្លែងលក់សំបុត្រមុនតម្រង់ជួរ ហើយទុកពេលដាច់ដោយឡែកសម្រាប់សារមន្ទីរជាតិ។",
+    "addresses": {
+      "zh": "索贴罗斯大道（3 街）",
+      "km": "មហាវិថីសុធារស (ផ្លូវលេខ ៣)"
+    }
+  },
+  "central-market": {
+    "en": "Enter by a single wing and use the dome to find your bearings whenever you switch aisles. Shop outside the central passage when you need room to stop.",
+    "zh": "从一个侧翼进入，每次换通道都用中央圆顶辨方向。需要停下比价时，走到主通道侧边。",
+    "km": "ចូលតាមស្លាបមួយ ហើយយកដំបូលមូលជាចំណុចសម្គាល់ពេលប្ដូរច្រក។ ឈប់ប្រៀបធៀបតម្លៃនៅចំហៀងផ្លូវធំ។",
+    "addresses": {
+      "zh": "128 街，新市场区，隆边区",
+      "km": "ផ្លូវលេខ ១២៨ សង្កាត់ផ្សារថ្មី ខណ្ឌដូនពេញ"
+    }
+  },
+  "national-museum": {
+    "en": "Arrive with time before the last ticket sale. Start with the sculpture galleries, then leave the courtyard for the end when you can take exterior photos.",
+    "zh": "给末班售票留余量。先看雕塑展厅，最后到庭院，从室外拍建筑。",
+    "km": "មកមុនម៉ោងលក់សំបុត្រចុងក្រោយ។ មើលសាលចម្លាក់សិន ហើយទុកទីធ្លាសម្រាប់ថតស្ថាបត្យកម្មខាងក្រៅនៅចុងដំណើរ។",
+    "addresses": {
+      "zh": "13 街与 178 街交会处，隆边区",
+      "km": "ផ្លូវលេខ ១៣ កែងផ្លូវលេខ ១៧៨ ខណ្ឌដូនពេញ"
+    }
+  },
+  "wat-ounalom": {
+    "en": "Make this a short daylight stop between the riverfront and the museum quarter. Pause at the outer courtyard if people are gathering for a service.",
+    "zh": "把寺院安排在白天河滨与博物馆街区之间。遇到礼拜人群时，先在外庭院停一停。",
+    "km": "ទស្សនាវត្តពេលថ្ងៃរវាងមាត់ទន្លេ និងតំបន់សារមន្ទីរ។ បើមានអ្នកប្រមូលផ្ដុំធ្វើពិធី សូមឈប់នៅទីធ្លាខាងក្រៅ។",
+    "addresses": {
+      "zh": "西索瓦河滨大道与 154 街交会处，隆边区",
+      "km": "វិថីព្រះស៊ីសុវត្ថិ កែងផ្លូវលេខ ១៥៤ ខណ្ឌដូនពេញ"
+    }
+  },
+  "independence-monument": {
+    "en": "Use the Sihanouk Boulevard park path for a front view around dusk. Stay on the pavement and continue east to the King Father’s statue.",
+    "zh": "傍晚从西哈努克大道的公园步道看正面。沿人行区向东接西哈努克纪念像。",
+    "km": "ពេលព្រលប់ មើលពីមុខលើផ្លូវសួនមហាវិថីសីហនុ។ បន្តទៅខាងកើតតាមផ្លូវដើរទៅព្រះបរមរូប។",
+    "addresses": {
+      "zh": "诺罗敦大道与西哈努克大道交会处",
+      "km": "មហាវិថីព្រះនរោត្តម កែងមហាវិថីព្រះសីហនុ"
+    }
+  },
+  "sosoro": {
+    "en": "Give the displays on the modern riel their own time. If you plan to use an audio guide, choose that ticket before entering the exhibition.",
+    "zh": "给现代瑞尔展区留出时间。想用语音导览，在进展厅前选带导览的票。",
+    "km": "ទុកពេលសម្រាប់ផ្នែកប្រាក់រៀលសម័យថ្មី។ បើចង់ប្រើមគ្គុទ្ទេសក៍សំឡេង ជ្រើសសំបុត្រដែលរួមបញ្ចូលវាមុនចូល។",
+    "addresses": {
+      "zh": "科萨马克大道 16 号，隆边区",
+      "km": "ផ្ទះលេខ ១៦ មហាវិថីព្រះមហាក្សត្រិយានីកុសុមៈ ខណ្ឌដូនពេញ"
+    }
+  },
+  "post-office": {
+    "en": "Visit during business hours if you want to send a postcard. If you are here for architecture, use the square to pair the post office and former civic buildings in one walk.",
+    "zh": "要寄明信片就安排营业时段；看建筑的话，绕邮政广场把邮局和周围旧公用建筑一并走到。",
+    "km": "មកក្នុងម៉ោងធ្វើការបើចង់ផ្ញើកាត។ បើមើលស្ថាបត្យកម្ម ដើរជុំវិញទីលានមើលប្រៃសណីយ៍ និងអគារសាធារណៈចាស់ៗ។",
+    "addresses": {
+      "zh": "13 街，隆边区",
+      "km": "ផ្លូវលេខ ១៣ ខណ្ឌដូនពេញ"
+    }
+  },
+  "raffles-le-royal": {
+    "en": "Plan the hotel frontage together with Wat Phnom, and book separately if you want an indoor dining stop.",
+    "zh": "把酒店外观和塔山寺排在同一段；想进酒店用餐再单独预约。",
+    "km": "ដាក់មុខសណ្ឋាគារ និងវត្តភ្នំក្នុងដំណើរតែមួយ។ កក់ដាច់ដោយឡែកបើចង់ញ៉ាំអាហារខាងក្នុង។",
+    "addresses": {
+      "zh": "隆边林荫道，隆边区",
+      "km": "រុក្ខវិថីដូនពេញ ខណ្ឌដូនពេញ"
+    }
+  },
+  "wat-botum": {
+    "en": "Combine the temple courtyard and the adjoining park in daylight. Keep the park and worship areas as separate stops in your route.",
+    "zh": "白天把寺院庭院和旁边公园放在一起走，按寺院礼拜区和公共公园分成两站。",
+    "km": "ទស្សនាទីធ្លាវត្ត និងសួនជាប់គ្នាពេលថ្ងៃ។ ដាក់តំបន់សក្ការៈ និងសួនសាធារណៈជាចំណតពីរផ្សេងគ្នា។",
+    "addresses": {
+      "zh": "索贴罗斯大道，隆边区",
+      "km": "មហាវិថីសុធារស ខណ្ឌដូនពេញ"
+    }
+  },
+  "wat-langka": {
+    "en": "Approach from the neighbourhood lanes before crossing to Independence Monument. Keep voices low inside the gate.",
+    "zh": "先从街区巷道进寺，再去独立纪念碑；过寺门后放低音量。",
+    "km": "ចូលពីផ្លូវសង្កាត់ មុនទៅវិមានឯករាជ្យ។ បន្ថយសំឡេងក្រោយចូលច្រកវត្ត។",
+    "addresses": {
+      "zh": "万景岗一区，万景岗区",
+      "km": "សង្កាត់បឹងកេងកងទី១ ខណ្ឌបឹងកេងកង"
+    }
+  },
+  "russian-market": {
+    "en": "Browse the covered aisles in the morning and leave space at the end for a food stop or a café in Tuol Tom Poung.",
+    "zh": "早上逛有棚通道，最后留时间吃市场小食或到堆多姆奔街区喝咖啡。",
+    "km": "ដើរតាមច្រកមានដំបូលពេលព្រឹក ហើយទុកពេលញ៉ាំអាហារ ឬផឹកកាហ្វេនៅទួលទំពូង។",
+    "addresses": {
+      "zh": "155 街，堆多姆奔",
+      "km": "ផ្លូវលេខ ១៥៥ ទួលទំពូង"
+    }
+  },
+  "tuol-sleng": {
+    "en": "Allow a pause after the memorial galleries. Carry cash for the entrance and keep older children close when deciding which exhibits to see together.",
+    "zh": "看完纪念展厅后留一段休息时间。带现金购票，带较大的孩子同行时先一起决定看哪些展项。",
+    "km": "ទុកពេលសម្រាកក្រោយមើលសាលតាំង។ យកសាច់ប្រាក់ទិញសំបុត្រ ហើយពិភាក្សាជាមួយកុមារធំៗថាតើគួរមើលផ្នែកណា។",
+    "addresses": {
+      "zh": "113 街与 350 街交会处，万景岗区",
+      "km": "ផ្លូវលេខ ១១៣ កែងផ្លូវលេខ ៣៥០ ខណ្ឌបឹងកេងកង"
+    }
+  },
+  "choeung-ek": {
+    "en": "Book a return ride and set enough time to follow the audio interpretation without rushing between the burial areas.",
+    "zh": "约好往返车，给语音导览留足时间，不必在墓地步道上赶行程。",
+    "km": "កក់យានទៅមក ហើយទុកពេលស្ដាប់ការពន្យល់ដោយមិនប្រញាប់តាមតំបន់កប់សព។",
+    "addresses": {
+      "zh": "钟屋，当哥区",
+      "km": "សង្កាត់ជើងឯក ខណ្ឌដង្កោ"
+    }
+  },
+  "sihanouk-statue": {
+    "en": "Start at Independence Monument, then take the eastbound park path to the pavilion for a second angle on the boulevard.",
+    "zh": "从独立纪念碑起步，沿公园向东到纪念亭，再换角度看大道。",
+    "km": "ចាប់ពីវិមានឯករាជ្យ ហើយដើរទៅខាងកើតតាមសួនដល់ព្រះពន្លា ដើម្បីមើលមហាវិថីពីមុំផ្សេង។",
+    "addresses": {
+      "zh": "西哈努克大道，隆边区",
+      "km": "មហាវិថីព្រះសីហនុ ខណ្ឌដូនពេញ"
+    }
+  },
+  "friendship-monument": {
+    "en": "Visit the sculpture from the park side, then pause on the paved path before continuing to Wat Botum.",
+    "zh": "从公园一侧看雕塑，再沿铺装步道停留片刻，接着走去波东寺。",
+    "km": "មើលរូបចម្លាក់ពីខាងសួន រួចឈប់បន្តិចលើផ្លូវក្រាលមុនទៅវត្តបទុម។",
+    "addresses": {
+      "zh": "波东公园，隆边区",
+      "km": "សួនវត្តបទុម ខណ្ឌដូនពេញ"
+    }
+  },
+  "chaktomuk-hall": {
+    "en": "Make the exterior a daytime riverfront stop. For a performance, plan the walk around the listed door time.",
+    "zh": "白天沿河走时看会堂外观；有演出门票就按入场时间规划步行。",
+    "km": "មើលខាងក្រៅពេលថ្ងៃតាមមាត់ទន្លេ។ បើទៅទស្សនាការសម្ដែង រៀបដំណើរតាមម៉ោងបើកទ្វារ។",
+    "addresses": {
+      "zh": "西索瓦河滨大道，隆边区",
+      "km": "វិថីព្រះស៊ីសុវត្ថិ ខណ្ឌដូនពេញ"
+    }
+  },
+  "bassac-lane": {
+    "en": "Go before the evening rush if you want to compare menus or choose a quieter table near the lane entrance.",
+    "zh": "想慢慢比较菜单或选靠巷口的安静座位，就在晚间高峰前到。",
+    "km": "មកមុនពេលមមាញឹកពេលល្ងាច បើចង់ប្រៀបធៀបមុខម្ហូប ឬរកតុស្ងប់ជិតមាត់ច្រក។",
+    "addresses": {
+      "zh": "308 街，桑园区",
+      "km": "ផ្លូវលេខ ៣០៨ ខណ្ឌចំការមន"
+    }
+  },
+  "olympic-stadium": {
+    "en": "For an architecture visit, start in daylight at the outside approach. For a match, leave time to find your numbered gate.",
+    "zh": "看建筑就白天从外部通道开始。看比赛则预留找编号入口的时间。",
+    "km": "សម្រាប់មើលស្ថាបត្យកម្ម ចាប់ពីច្រកខាងក្រៅពេលថ្ងៃ។ សម្រាប់ការប្រកួត ទុកពេលរកលេខច្រក។",
+    "addresses": {
+      "zh": "西哈努克大道",
+      "km": "មហាវិថីព្រះសីហនុ"
+    }
+  },
+  "factory-phnom-penh": {
+    "en": "Pick a particular exhibition or event before crossing town, then allow time to walk the routes between the old factory bays.",
+    "zh": "跨街区前先选好展览或活动，再留时间走旧厂房间的通道。",
+    "km": "ជ្រើសការតាំង ឬកម្មវិធីជាក់លាក់មុនធ្វើដំណើរឆ្លងក្រុង ហើយទុកពេលដើររវាងរោងចាស់ៗ។",
+    "addresses": {
+      "zh": "2 号国道，棉芷区",
+      "km": "ផ្លូវជាតិលេខ ២ ខណ្ឌមានជ័យ"
+    }
+  },
+  "koh-pich": {
+    "en": "Choose a fixed riverside pickup landmark before starting your walk, especially if you continue into the island after dark.",
+    "zh": "开始步行前先选好河边回程上车点，天黑后还要往岛内走时尤其方便。",
+    "km": "ជ្រើសចំណុចឡើងយាននៅមាត់ទន្លេមុនចាប់ដើរ ជាពិសេសបើបន្តចូលកោះក្រោយងងឹត។",
+    "addresses": {
+      "zh": "钻石岛，桑园区",
+      "km": "កោះពេជ្រ ខណ្ឌចំការមន"
+    }
+  },
+  "coconut-park": {
+    "en": "Check your chosen activity at arrival and agree on a meeting point beside the path before children head to play.",
+    "zh": "到场先确认想参加的项目，带孩子进入活动区前约在园路旁集合。",
+    "km": "ពិនិត្យសកម្មភាពពេលមកដល់ ហើយណាត់កន្លែងជួបក្បែរផ្លូវសួនមុនកុមារចូលលេង។",
+    "addresses": {
+      "zh": "钻石岛，桑园区",
+      "km": "កោះពេជ្រ ខណ្ឌចំការមន"
+    }
+  },
+  "koh-dach": {
+    "en": "Start with one workshop in a village and set a return crossing time before adding riverside stops.",
+    "zh": "先选一个村里织坊，确定返程渡河时间后再加河岸停留。",
+    "km": "ចាប់ពីកន្លែងត្បាញមួយក្នុងភូមិ ហើយណាត់ម៉ោងឆ្លងត្រឡប់មុនបន្ថែមចំណតមាត់ទន្លេ។",
+    "addresses": {
+      "zh": "丝绸岛，水净华区",
+      "km": "កោះដាច់ ខណ្ឌជ្រោយចង្វារ"
+    }
+  },
+  "phnom-penh-safari": {
+    "en": "Use the park map to choose a short first loop, especially with children, and group the enclosures by area.",
+    "zh": "亲子游先按园区图排一圈短路线，把同一区域的动物展区放在一起。",
+    "km": "ប្រើផែនទីសួនជ្រើសផ្លូវជុំខ្លីសិន ជាពិសេសពេលមានកុមារ ហើយដាក់កន្លែងសត្វជិតគ្នាជាក្រុម។",
+    "addresses": {
+      "zh": "白达塞，水净华区",
+      "km": "សង្កាត់ព្រែកតាសេក ខណ្ឌជ្រោយចង្វារ"
+    }
+  },
+  "amarak-farm": {
+    "en": "Bring shoes for outdoor paths and begin at reception so you can distinguish visitor routes from the growing plots.",
+    "zh": "穿适合户外小路的鞋，从接待处开始，分清游客路线与种植作业区。",
+    "km": "ពាក់ស្បែកជើងសមសម្រាប់ផ្លូវខាងក្រៅ ហើយចាប់ពីកន្លែងទទួលភ្ញៀវដើម្បីស្គាល់ផ្លូវទស្សនា និងតំបន់ដាំដុះ។",
+    "addresses": {
+      "zh": "克巴高，铁桥头区",
+      "km": "សង្កាត់ក្បាលកោះ ខណ្ឌច្បារអំពៅ"
+    }
+  },
+  "bophana-center": {
+    "en": "Choose one subject for your archive visit. Check separately if the event you want is a screening or a public talk.",
+    "zh": "查档案先定一个主题；如果为活动而来，先分清当天是放映还是公开讲座。",
+    "km": "ជ្រើសប្រធានបទមួយសម្រាប់មើលបណ្ណសារ។ បើទៅចូលកម្មវិធី ពិនិត្យថាជាការបញ្ចាំង ឬការពិភាក្សាសាធារណៈ។",
+    "addresses": {
+      "zh": "200 街，隆边区",
+      "km": "ផ្លូវលេខ ២០០ ខណ្ឌដូនពេញ"
+    }
+  },
+  "win-win-memorial": {
+    "en": "Take water for the open plaza and read the reliefs before walking farther back for a full view.",
+    "zh": "广场开阔，带上饮水。先沿碑脚读浮雕，再退到远处看全景。",
+    "km": "យកទឹកសម្រាប់ដើរលើទីលានបើកចំហ។ មើលចម្លាក់ជើងវិមានសិន រួចថយក្រោយមើលទាំងមូល។",
+    "addresses": {
+      "zh": "李永法大道，水净华区",
+      "km": "មហាវិថី លី យ៉ុងផាត់ ខណ្ឌជ្រោយចង្វារ"
+    }
+  },
+  "garden-city-water-park": {
+    "en": "Start by matching each child’s height to the ride rules and agree on a dry meeting point before the group splits up.",
+    "zh": "先按孩子身高确认可玩的项目，分开活动前约一个干燥的集合点。",
+    "km": "ចាប់ពីផ្ទៀងកម្ពស់កុមារជាមួយលក្ខខណ្ឌស្លាយ ហើយណាត់កន្លែងជួបស្ងួតមុនបែកក្រុម។",
+    "addresses": {
+      "zh": "白达塞，李永法大道旁，水净华区",
+      "km": "សង្កាត់ព្រែកតាសេក ក្បែរមហាវិថី លី យ៉ុងផាត់ ខណ្ឌជ្រោយចង្វារ"
+    }
+  },
+  "phnom-oudong": {
+    "en": "Begin the climb early, keep water handy, and plan the ridge and stair descent while there is daylight.",
+    "zh": "早点开始登山，随手带水，把山脊步行和台阶下山都安排在白天。",
+    "km": "ចាប់ផ្ដើមឡើងពីព្រឹក យកទឹកជាប់ខ្លួន ហើយដើរលើខ្នងភ្នំ និងចុះជណ្ដើរពេលនៅមានពន្លឺ។",
+    "addresses": {
+      "zh": "乌栋",
+      "km": "ឧដុង្គ"
+    }
+  },
+  "tonle-bati": {
+    "en": "Give the temple the first part of the visit and use the lakeshore for a later break. Keep both stop names for the driver.",
+    "zh": "前半段先看古寺，再到湖边休息。把寺庙和湖岸两个停靠点都告诉司机。",
+    "km": "ទស្សនាប្រាសាទមុន ហើយសម្រាកនៅមាត់ទឹកក្រោយ។ ប្រាប់ឈ្មោះចំណតទាំងពីរដល់អ្នកបើកបរ។",
+    "addresses": {
+      "zh": "巴蒂县",
+      "km": "ស្រុកបាទី"
+    }
+  },
+  "phnom-chisor": {
+    "en": "Use the cooler morning for the stairs. Stop on the landings before continuing to the hilltop sanctuary.",
+    "zh": "把爬台阶安排在较凉爽的早晨，在平台分段歇脚，再上山顶神殿。",
+    "km": "ឡើងជណ្ដើរពេលព្រឹកត្រជាក់ ហើយសម្រាកតាមទីសម្រាកមុនបន្តទៅប្រាសាទលើកំពូល។",
+    "addresses": {
+      "zh": "三隆县",
+      "km": "ស្រុកសំរោង"
+    }
+  },
+  "phnom-tamao": {
+    "en": "Ask at the entrance which paths connect the enclosures you want to see. Leave enough time for quiet observation under the trees.",
+    "zh": "先在入口问清要看的展区如何相连，再预留在树荫下安静观察动物的时间。",
+    "km": "សួរនៅច្រកថាផ្លូវណាភ្ជាប់តំបន់សត្វដែលចង់មើល ហើយទុកពេលសង្កេតស្ងាត់ៗក្រោមដើមឈើ។",
+    "addresses": {
+      "zh": "巴蒂县",
+      "km": "ស្រុកបាទី"
+    }
+  },
+  "mekong-island": {
+    "en": "Confirm which island and landing your ride is using before departure. Choose one village lane to explore first.",
+    "zh": "出发前和司机确认岛名与上岸点，先选一条村巷慢慢走。",
+    "km": "បញ្ជាក់ឈ្មោះកោះ និងកន្លែងឡើងគោកមុនចេញ។ ជ្រើសផ្លូវភូមិមួយដើម្បីដើរមើលសិន។",
+    "addresses": {
+      "zh": "奥克尼亚泰岛，水净华区",
+      "km": "កោះឧកញ៉ាតី ខណ្ឌជ្រោយចង្វារ"
+    }
+  },
+  "old-market": {
+    "en": "Visit during daytime trading and note the cross street at your entrance before browsing the narrow aisles.",
+    "zh": "白天营业时去，逛窄巷之前记下入口横街，出来容易找回河岸。",
+    "km": "មកពេលលក់ដូរពេលថ្ងៃ ហើយចាំផ្លូវកែងច្រកចូលមុនដើរតាមច្រកតូចៗ។",
+    "addresses": {
+      "zh": "13 街与 110 街交会处，隆边区",
+      "km": "ផ្លូវលេខ ១៣ កែងផ្លូវលេខ ១១០ ខណ្ឌដូនពេញ"
+    }
+  },
+  "orianussey-market": {
+    "en": "Start with the street-level shops. Leave large bags behind if you plan to use the narrow internal stairs.",
+    "zh": "先看沿街店面；要走市场内较窄的楼梯时，尽量轻装。",
+    "km": "មើលហាងជាប់ផ្លូវសិន។ កុំយកកាបូបធំបើចង់ឡើងជណ្ដើរតូចក្នុងផ្សារ។",
+    "addresses": {
+      "zh": "182 街，七玛卡区",
+      "km": "ផ្លូវលេខ ១៨២ ខណ្ឌប្រាំពីរមករា"
+    }
+  },
+  "royal-railway-station": {
+    "en": "Separate a short facade visit from a train journey. Passengers should use their departure station and time as the schedule anchor.",
+    "zh": "只看车站外观可短停；要乘火车，就按车票上的出发站与时刻安排行程。",
+    "km": "បែងចែកការមើលមុខអគារខ្លីៗពីការជិះរថភ្លើង។ អ្នកដំណើររៀបដំណើរតាមស្ថានីយ និងម៉ោងលើសំបុត្រ។",
+    "addresses": {
+      "zh": "莫尼旺大道，隆边区",
+      "km": "មហាវិថីព្រះមុនីវង្ស ខណ្ឌដូនពេញ"
+    }
+  },
+  "chroy-changvar-bridge": {
+    "en": "Choose a public riverbank viewpoint in daylight and approach the two spans from the bank side.",
+    "zh": "白天选公共河岸机位，从岸边看两座并行桥。",
+    "km": "ជ្រើសកន្លែងមើលសាធារណៈតាមច្រាំងពេលថ្ងៃ ហើយមើលស្ពានស្របទាំងពីរពីខាងច្រាំង។",
+    "addresses": {
+      "zh": "水净华区、洞里萨河",
+      "km": "ខណ្ឌជ្រោយចង្វារ ទន្លេសាប"
+    }
+  },
+  "wat-sarawan": {
+    "en": "Use the temple as a quiet stop between the museum and the streets farther inland. Leave the courtyard clear during worship.",
+    "zh": "从博物馆往市区内侧走时，在寺院短停；礼拜期间给庭院留出空间。",
+    "km": "ឈប់ស្ងាត់ៗនៅវត្តរវាងសារមន្ទីរ និងផ្លូវខាងក្នុង។ ទុកទីធ្លាឱ្យទំនេរពេលមានពិធី។",
+    "addresses": {
+      "zh": "隆边区",
+      "km": "ខណ្ឌដូនពេញ"
+    }
+  },
+  "al-serkal-mosque": {
+    "en": "Take the street view first and ask at the gate about entry outside prayer times. Dress for a place of worship if going inside.",
+    "zh": "先看街景，再在门口询问礼拜以外的入内时间。计划入内时穿适合宗教场所的衣服。",
+    "km": "មើលពីផ្លូវសិន ហើយសួរច្រកអំពីម៉ោងចូលក្រៅពេលថ្វាយបង្គំ។ ស្លៀកពាក់សមរម្យបើចូលខាងក្នុង។",
+    "addresses": {
+      "zh": "86 街，隆边区",
+      "km": "ផ្លូវលេខ ៨៦ ខណ្ឌដូនពេញ"
+    }
+  },
+  "vattanac-capital": {
+    "en": "Walk past both street views before choosing an indoor stop. Use the directory to find the correct hotel, office or restaurant entrance.",
+    "zh": "先沿街换两个角度看外形。想进楼时，用目录找对应的酒店、办公或餐饮入口。",
+    "km": "ដើរមើលពីរមុំពីផ្លូវសិន។ ប្រើបញ្ជីទីតាំងរកច្រកសណ្ឋាគារ ការិយាល័យ ឬភោជនីយដ្ឋាន។",
+    "addresses": {
+      "zh": "莫尼旺大道，隆边区",
+      "km": "មហាវិថីព្រះមុនីវង្ស ខណ្ឌដូនពេញ"
+    }
+  }
+}

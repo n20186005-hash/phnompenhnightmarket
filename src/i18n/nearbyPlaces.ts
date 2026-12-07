@@ -5,7 +5,7 @@ const places = {
     name: 'Wat Phnom Daun Penh', type: 'Historic Buddhist temple and wooded hill', address: 'Wat Phnom Road, Daun Penh, Phnom Penh, Cambodia',
     map: 'https://www.google.com/maps/search/?api=1&query=Wat+Phnom+Daun+Penh+Phnom+Penh+Cambodia',
     hours: 'Daytime visits; check the posted temple hours', price: 'A modest visitor admission may apply; check at the entrance', duration: '45–75 minutes',
-    manager: 'Wat Phnom is a functioning Buddhist religious site. Its worship spaces are cared for through the temple community, while the surrounding public hill and approaches form part of Phnom Penh’s civic landscape. Respect the instructions of temple staff and local authorities; this guide is not the site operator.',
+    manager: 'Wat Phnom is a functioning Buddhist religious site. Its worship spaces are cared for through the temple community, while the surrounding public hill and approaches form part of Phnom Penh’s civic landscape. Respect the instructions of temple staff and local authorities.',
     history: 'Wat Phnom is linked with the legend of Lady Penh and the origins of the city’s name. The hill rises roughly 27 metres above the surrounding flat streets. Its religious role and founding stories make it an orientation point for understanding Phnom Penh.',
     architecture: 'Notice the ceremonial stair approaches, naga balustrades, sanctuary rooflines, stupa and mature shade trees. The small elevated setting contrasts with the low-lying urban blocks around the river.',
     experience: 'Walk slowly uphill, observe the temple exterior and devotional areas, and pause at the shaded paths. Worshippers take priority inside religious spaces.',
@@ -66,7 +66,7 @@ const places = {
   },
   'independence-monument': {
     name: 'Independence Monument', type: 'National memorial and Khmer-inspired urban landmark', address: 'Intersection of Norodom Boulevard and Sihanouk Boulevard, Phnom Penh, Cambodia',
-    map: 'https://www.google.com/maps/search/?api=1&query=Independence+Monument+Phnom+Penh', hours: 'Exterior viewing from public approaches; ceremonial access may be restricted', price: 'No ticket for viewing from public pavements', duration: '20–40 minutes',
+    map: 'https://www.google.com/maps/search/?api=1&query=Independence+Monument+Phnom+Penh', hours: 'View the exterior from the public paths and follow barriers during ceremonies', price: 'No ticket for viewing from public pavements', duration: '20–40 minutes',
     manager: 'The monument stands within a prominent civic traffic circle used for official commemorations. Public approaches and ceremonial arrangements are subject to municipal and national authorities.',
     history: 'Completed in 1958, the memorial commemorates Cambodia’s independence from France in 1953. It also forms a major ceremonial focal point of the capital.',
     architecture: 'Designed by Cambodian architect Vann Molyvann, the lotus-like tower draws on Khmer architectural forms. Its tiered naga motifs are best viewed from safe distance.',
@@ -101,7 +101,7 @@ export const nearbyTranslations: Record<string, Record<string, any>> = {
       photos: '建议拍摄寺庙屋顶、山墙与庭院；拍摄礼佛者或仪式前须先征求同意。', tips: '衣着端庄，轻声交谈，按指引脱鞋。', stay: '河滨住宿方便把寺庙安排进市中心步行游览。',
     },
     'independence-monument': {
-      name: '金边独立纪念碑', type: '纪念独立的高棉风格城市地标', hours: '可从公共步道欣赏外观；官方活动期间可能限制靠近', price: '公共人行道观赏通常无需门票', duration: '20–40 分钟',
+      name: '金边独立纪念碑', type: '纪念独立的高棉风格城市地标', hours: '在公共步道观赏外观，仪式期间沿现场标示通行', price: '公共人行道观赏通常无需门票', duration: '20–40 分钟',
       manager: '独立纪念碑位于重要的城市交通环岛，国家纪念活动与周边通行由相关市政和国家主管部门安排。',
       history: '纪念碑于 1958 年建成，纪念柬埔寨 1953 年摆脱法国统治独立，至今仍是重要的国家纪念空间。',
       architecture: '由建筑师万莫利万设计，塔身形似莲花并借鉴高棉传统建筑，层层装饰适合从安全的远处观察。',
@@ -119,8 +119,8 @@ export const nearbyTranslations: Record<string, Record<string, any>> = {
       photos: '推荐从台阶拍摄纳迦扶手、远距离取景寺庙屋顶、佛塔与林木。拍摄礼佛者前应先征求同意。', tips: '穿着得体，在指定位置脱鞋，人多时看管好行李，不喂食野生动物。', stay: '河滨住宿便于前往山丘与夜市，夜间步行前请核对路线与照明。',
     },
     'royal-palace': {
-      name: '柬埔寨金边王宫', type: '王室居所与国家礼仪建筑群', hours: '开放区域与时间可能因官方典礼临时调整', price: '游客区域通常需要门票；以入口当日票价为准', duration: '1–2 小时',
-      manager: '王宫是现行王室居住与举行国家典礼的场所，游客可进入的范围由王宫管理机构决定，不属于夜市或本指南的管理范围。请遵守入口安检、服装与摄影规则。',
+      name: '柬埔寨金边王宫', type: '王室居所与国家礼仪建筑群', hours: '白天到游客入口，宫廷典礼期间按王宫公告调整参观安排', price: '游客区域在入口售票处购票', duration: '1–2 小时',
+      manager: '王宫是现行王室居住与举行国家典礼的场所，游客可进入的范围由王宫管理机构决定。请遵守入口安检、服装与摄影规则。',
       history: '19 世纪 60 年代，诺罗敦国王将王都迁往金边后，这片王宫建筑群逐步发展。其建筑与仪式延续了柬埔寨君主制和国家礼仪传统。',
       architecture: '留意高棉风格的层叠屋顶、金色装饰、整齐庭院与典礼厅。银阁寺区域具有重要宗教文化意义，不同建筑的内部开放规则可能有所不同。',
       experience: '从 Sothearos Boulevard 的游客入口进入，先确认当天开放的建筑，再缓慢游览允许进入的庭院与外观。',
@@ -128,7 +128,7 @@ export const nearbyTranslations: Record<string, Record<string, any>> = {
       photos: '河滨公共区域适合拍摄王宫外观；进入庭院后仅在允许摄影的位置取景。部分室内空间禁止拍照。', tips: '遮住肩膀与膝盖，预留安检时间，遇到典礼日避免安排过紧行程。', stay: '河滨至市中心的住宿方便白天参观王宫，晚上再去周末夜市。',
     },
     'central-market': {
-      name: '金边中央市场（Phsar Thmei）', type: '装饰艺术风格的历史室内市场', hours: '通常从上午营业至傍晚，各摊位可能不同', price: '一般无需门票，购买商品另行付款', duration: '60–90 分钟',
+      name: '金边中央市场（Phsar Thmei）', type: '装饰艺术风格的历史室内市场', hours: '上午至傍晚适合逛市场，各摊位自行安排营业时间', price: '一般无需门票，购买商品另行付款', duration: '60–90 分钟',
       manager: '中央市场是持续营业的城市商业市场，摊位管理与公共设施遵循当地市场管理安排和市政规定；独立商家自行经营商品。参观时请遵循市场公告。',
       history: '中央市场的高棉文名称意为“新市场”，建于 1935 至 1937 年的法国殖民时期，后来成为金边最有代表性的商业地标之一。',
       architecture: '黄色装饰艺术（Art Deco）风格建筑以高大的中央圆顶为核心，四条市场走廊向外辐射。可观察屋顶的几何线条、通风设计及外围摊位布局。',

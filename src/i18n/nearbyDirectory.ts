@@ -1,5 +1,7 @@
 import { nearbyPlaces, nearbySlugs, nearbyTranslations } from './nearbyPlaces';
 import { nearbyReferences, nearbyVerified } from './nearbyVerified';
+import { visitFacts } from './nearbyPageCopy';
+import advice from './nearbyAdvice.json';
 import newPlaces from './nearbyNew.json';
 import { visitDetailLabels, nearbyVisit, type PlaceLanguage, type VisitType } from './nearbyVisit';
 
@@ -16,6 +18,33 @@ interface PlaceEntry {
   }>;
 }
 const entries: Record<string, PlaceEntry> = newPlaces;
+const travelAdvice: Record<string, Record<PlaceLanguage, string> & { addresses: Record<'zh' | 'km', string> }> = advice;
+
+const regionNames = {
+  'Phnom Penh': { en: 'Phnom Penh', zh: '金边', km: 'រាជធានីភ្នំពេញ' },
+  Kandal: { en: 'Kandal', zh: '干丹省', km: 'ខេត្តកណ្ដាល' },
+  Takeo: { en: 'Takeo', zh: '茶胶省', km: 'ខេត្តតាកែវ' },
+};
+
+const specificAddresses: Record<string, string> = {
+  'national-museum': 'Streets 13 and 178, Daun Penh, Phnom Penh, Cambodia',
+  sosoro: '16 Preah Moha Ksatreiyani Kossamak Avenue, Daun Penh, Phnom Penh, Cambodia',
+  'tuol-sleng': 'Streets 113 and 350, Boeung Keng Kang, Phnom Penh, Cambodia',
+  'garden-city-water-park': 'Prek Tasek, off Ly Yong Phat Boulevard, Chroy Changvar, Phnom Penh, Cambodia',
+};
+
+const linkedOriginals: Record<string, string> = {
+  'wat-phnom': 'post-office', 'royal-palace': 'national-museum', 'national-museum': 'royal-palace',
+  'central-market': 'orianussey-market', 'wat-ounalom': 'royal-palace', 'independence-monument': 'sihanouk-statue',
+};
+
+function placeAddress(slug: string, lang: PlaceLanguage, locality: string, english: string) {
+  if (lang === 'en') return specificAddresses[slug] ?? english;
+  const local = regionNames[locality as keyof typeof regionNames][lang];
+  return lang === 'zh'
+    ? `柬埔寨${local}，${travelAdvice[slug].addresses.zh}`
+    : `${travelAdvice[slug].addresses.km} ${local} ប្រទេសកម្ពុជា`;
+}
 
 const visitLabels = {
   en: { walk: 'From the night market, use the place link below to find the visitor entrance. Follow pavements and marked crossings, or use a tuk-tuk if crossing town.', drive: 'Arrange a tuk-tuk or a car from the night market area. Save the exact destination and agree on the return pickup before setting out.', photo: 'Photo source', location: 'Address / area', review: 'See ratings and reviews on Google Maps', name: 'Place', region: 'Cambodia', stay: 'Stay near the night market if this is one stop on a longer Phnom Penh visit. Arrange return transport before leaving for an outlying site.' },
@@ -29,11 +58,19 @@ export function getPlace(slug: string, locale: string) {
   const detail = visitDetailLabels[lang];
   const entry = entries[slug];
   const verified = nearbyVerified[slug]?.[lang];
+  const facts = visitFacts[slug]?.[lang];
+  const recommendation = travelAdvice[slug][lang];
   if (!entry) {
+    const original = { ...nearbyPlaces[slug], ...nearbyTranslations[lang]?.[slug] };
     return {
-      ...nearbyPlaces[slug], ...nearbyTranslations[lang]?.[slug],
+      ...original,
+      ...facts,
+      originalSource: facts ? original.source : undefined,
+      address: placeAddress(slug, lang, 'Phnom Penh', original.address),
+      recommendation, nextStop: linkedOriginals[slug],
+      transport: facts?.transport ?? original.route[0],
       pictures: [1, 2].map((n) => `/nearby/${slug}-${n}.jpg`),
-      locality: 'Phnom Penh', labels, detail, transport: labels.walk, added: false, photoSource: null,
+      locality: 'Phnom Penh', labels, detail, added: false, photoSource: null,
     };
   }
   const { content, locality, kind, area, photo, extraPhoto } = entry;
@@ -53,18 +90,20 @@ export function getPlace(slug: string, locale: string) {
   const encodedDestination = encodeURIComponent(destination);
   const management = kind === 'public' || kind === 'outing' || kind === 'temple' || kind === 'market'
     ? detail[kind] : null;
-  const transport = verified?.transport ?? local.transport;
+  const transport = facts?.transport ?? verified?.transport ?? local.transport;
   return {
-    ...local, type, duration, address: `${area}, ${labels.region}`, locality,
+    ...local, type, duration, recommendation, locality,
+    address: placeAddress(slug, lang, locality, [area, area.includes(locality) ? null : locality, labels.region].filter(Boolean).join(', ')),
     map: `https://www.google.com/maps/search/?api=1&query=${encodedDestination}`,
     directions: `https://www.google.com/maps/dir/?api=1&destination=${encodedDestination}`,
     history: local.body, architecture: local.look, route: [transport, local.look, local.photoTip],
     tips, photos: local.photoTip, stay: labels.stay, transport, management, detail, nextStop: entry.nextStop,
-    source: verified?.source ?? nearbyReferences[slug] ?? photo?.[1],
+    originalSource: facts ? nearbyReferences[slug] : undefined,
+    source: facts?.source ?? verified?.source ?? nearbyReferences[slug] ?? photo?.[1],
     pictures: extraPhoto ? [photo[0], extraPhoto.path] : [photo[0]],
     extraCaption: extraPhoto?.caption[lang], extraSource: extraPhoto?.source, photoSource: photo?.[1], added: true, labels,
-    hours: verified?.hours ?? hours,
-    price: verified?.price ?? price,
+    hours: facts?.hours ?? verified?.hours ?? hours,
+    price: facts?.price ?? verified?.price ?? price,
   };
 }
 
