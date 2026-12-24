@@ -493,7 +493,7 @@
     "tagline": "An independent travel information guide — not a booking or commercial site.",
     "disclaimer": "Attraction information is cross-checked against public materials from Phnom Penh City Hall, the Phnom Penh Tourism Department, and the Cambodia Ministry of Tourism. No commercial recommendations are included. Verify hours and details before your visit.",
     "ratingNote": "Visitor ratings reflect Google Maps data and were last checked in October 2026. This guide does not collect its own reviews.",
-    "rights": "© {year} Phnom Penh Night Market Guide. Non-profit travel information.",
+    "rights": "© {year} Phnom Penh Night Market Guide. Independent travel information.",
     "navTitle": "Sections",
     "langTitle": "Languages",
     "links": {
@@ -506,7 +506,7 @@
     "privacy": "Privacy Policy",
     "terms": "Terms of Service",
     "cookies": "Cookie Settings",
-    "nonProfit": "This site is an independent, non-profit travel guide with no commercial partnership or vested interest in any specific vendor, hotel, or service provider inside the night market. All information is provided for objective traveller reference."
+    "nonProfit": "This site is an independent travel guide with no commercial partnership or vested interest in any specific vendor, hotel, or service provider inside the night market. All information is provided for objective traveller reference."
   },
   "topicLinks": {
     "title": "Practical Guides",
@@ -598,7 +598,7 @@
   "facilities": {
     "title": "Visitor Facilities & Services",
     "subtitle": "To help you plan your trip, here is a practical overview of infrastructure and services around the night market and its surrounding area.",
-    "disclaimer": "Note: As a non-profit guide, we list only categories of nearby facilities and do not recommend specific businesses.",
+    "disclaimer": "Note: As an independent guide, we list only categories of nearby facilities and do not recommend specific businesses.",
     "groups": [
       {
         "title": "On-site Facilities",
