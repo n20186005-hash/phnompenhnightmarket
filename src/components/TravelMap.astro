@@ -1,0 +1,106 @@
+---
+import { languages, languagesList, buildAlternates } from '../i18n/ui';
+import { getPlace } from '../i18n/nearbyDirectory';
+import { copy, stops } from '../i18n/phnomMap.json';
+
+interface Props { lang: 'km' | 'en' | 'zh' }
+const { lang } = Astro.props;
+const t = copy[lang];
+const prefix = lang === 'km' ? '/' : '/' + lang + '/';
+const urls = buildAlternates('phnom-penh-travel-map');
+const [hours,minutes] = { km:['ម៉ោង','នាទី'], en:['h','min'], zh:['小时','分钟'] }[lang];
+function point(slug: string) {
+  const place = getPlace(slug, lang);
+  const name = lang === 'en' ? place.name : place.name.replace(/\s*[（(][A-Za-z ]+[）)]$/u, '');
+  return { name, map: place.map };
+}
+const routes = ['#8a3521','#176146','#165b89','#71418b','#815208'].map((ink,i) => ({
+  ink, key:'ABCDE'[i], title:t[4+i*2], tip:t[5+i*2],
+  duration:['4–5','3–4','2–3','3–4','9–12'][i],
+  points:stops.slice(i*3,i*3+3).map(p => ({...p, place:point(p.slug)}))
+}));
+const refs = ['https://ctb.gov.kh/travel-tips/25','https://www.kohpichcity.com/projects/coconut-park',
+  'https://sosoro.nbc.gov.kh/','https://www.wildlifealliance.org/phnom-tamao-sanctuary/',
+  'https://www.gov.uk/foreign-travel-advice/cambodia/getting-help'];
+---
+<!doctype html>
+<html lang={lang}>
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>{t[0]}</title>
+  <meta name="description" content={t[1]} />
+  <link rel="canonical" href={urls[lang]} />
+  {languagesList.map(l => <link rel="alternate" hreflang={l} href={urls[l]} />)}
+  <link rel="alternate" hreflang="x-default" href={urls.xDefault} />
+  <meta property="og:title" content={t[0]} />
+  <meta property="og:url" content={urls[lang]} />
+  <meta property="og:description" content={t[1]} />
+</head>
+<body>
+<main>
+  <header><a href={prefix}>{t[27]}</a>
+    {languagesList.map(l => <a lang={l} hreflang={l} aria-current={lang===l?'page':undefined} href={urls[l]}>{languages[l]}</a>)}
+  </header>
+  <h1>{t[0]}</h1><p>{t[2]}</p>
+  <nav>{routes.map(r => <a style={'--ink:'+r.ink} href={'#'+r.key}><b>{r.key}</b> {r.title} · {r.duration} {hours}</a>)}</nav>
+  <p>{t[3]}</p>
+  {routes.map(r => <section id={r.key} style={'--ink:'+r.ink}>
+    <h2>{r.key} · {r.title}</h2><strong>{r.duration} {hours}</strong>
+    <p>{r.tip}</p>
+    <div class="spread">
+      <figure>
+        <div class="chart">
+          <svg aria-hidden="true" viewBox="0 0 100 100" preserveAspectRatio="none">
+            {r.key==='C' && <path d="M100 0H45 Q65 40 80 52 T96 100H100Z" fill="#aedbe0"/>}
+            {r.key==='B' && <path d="M55 0 Q85 50 60 100" fill="none" stroke="#aedbe0" stroke-width="6"/>}
+            {r.key==='E' && <ellipse cx="10" cy="12" rx="11" ry="6" fill="#aedbe0"/>}
+            <polyline points={r.points.map(p=>p.x+','+p.y).join(' ')} stroke="currentColor" stroke-width="4" stroke-dasharray="7 6" fill="none" vector-effect="non-scaling-stroke"/>
+          </svg>
+          <span aria-hidden="true">↑ {lang === "km" ? "ជើង" : lang === "zh" ? "北" : "N"}</span>
+          {r.points.map((p,j)=><a class="pin" href={'#'+p.slug} aria-label={r.key+(j+1)+' '+p.place.name} style={'left:'+p.x+'%;top:'+p.y+'%'}>{r.key}{j+1}</a>)}
+        </div>
+        <figcaption>{r.points.map((p,j)=><a href={'#'+p.slug}><b>{r.key}{j+1}</b> {p.place.name}</a>)}</figcaption>
+      </figure>
+      <div>{r.points.map((p,j)=><article id={p.slug}>
+        <h3>{r.key}{j+1} · <a href={prefix+'nearby/'+p.slug+'/'}>{p.place.name}</a></h3>
+        <strong>{p.time} {minutes}</strong>
+        <p>{p[lang]}</p>
+        <a class="loc" href={p.place.map} rel="noreferrer">{t[26]} ↗</a>
+      </article>)}</div>
+    </div>
+  </section>)}
+  <section><h2>{t[14]}</h2>{t.slice(15,18).map(line=><p>{line}</p>)}</section>
+  <section><h2>{t[29]}</h2>{[18,20,22,24].map(i=><details><summary>{t[i]}</summary><p>{t[i+1]}</p></details>)}</section>
+  <footer><h2>{t[28]}</h2>{refs.map((url,i)=><a href={url} rel="noreferrer">{i===4?'117 / 118 / 119':getPlace(['national-museum','coconut-park','sosoro','phnom-tamao'][i],lang).name} ↗</a>)}</footer>
+</main>
+</body>
+</html>
+<style is:global>
+  body{margin:0;background:#faf9f1;color:#193633;font:17px/1.75 system-ui,sans-serif;overflow-wrap:anywhere}
+  main{max-width:980px;margin:auto;padding:16px}
+  body:lang(km){line-height:2}
+  header,footer{display:flex;align-items:center;gap:12px;flex-wrap:wrap}
+  header a:first-child{margin-right:auto}
+  h1{font-size:clamp(28px,5vw,48px);line-height:1.5}
+  h2,h3,p{margin:.5em 0}
+  a,summary,h2,h3,strong{color:var(--ink,#10524b)}
+  a,summary{font-weight:700;text-underline-offset:4px}
+  a:focus-visible,summary:focus-visible{outline:4px solid #c14400;outline-offset:3px}
+  nav,figcaption{display:grid;gap:8px}
+  nav a,figcaption a,summary{padding:10px;background:white;border-radius:10px;cursor:pointer;font-size:17px}
+  b,.pin,.loc{background:var(--ink);color:white;padding:5px 10px;border-radius:8px}
+  section,footer{margin:30px 0;border-top:2px solid var(--ink,#135a50);padding-top:15px}
+  figure{margin:0;min-width:0}
+  .chart{height:238px;position:relative;overflow:hidden;border-radius:16px;margin-bottom:10px;background:repeating-linear-gradient(35deg,#ebe9d7 0 2px,#f3f1e3 2px 24px);color:var(--ink)}
+  svg{width:100%;height:100%;display:block}
+  span{position:absolute;right:4px;top:0;font:bold 14px/1.5 system-ui;color:#193633}
+  .pin{position:absolute;transform:translate(-50%,-50%);border:3px solid white;border-radius:50%;font:bold 17px/44px system-ui;display:grid;place-items:center;text-align:center;width:44px;height:44px;padding:0;text-decoration:none}
+  .spread{display:grid;gap:24px;grid-template-columns:minmax(0,1fr);margin-top:20px}
+  article{padding:0 0 20px;margin-bottom:16px;border-bottom:1px solid #d3d5bf}
+  article:target{background:#fff1c7}
+  .loc{display:inline-block;padding:10px 14px}
+  details{margin:8px 0}
+  footer h2{width:100%}
+  @media(min-width:760px){.spread{grid-template-columns:38% 1fr}figure{align-self:start}nav{grid-template-columns:1fr 1fr}}
+</style>

@@ -3,7 +3,7 @@ import { extraGuideSlugs } from '../i18n/extraGuides';
 import { placeSlugs } from '../i18n/nearbyDirectory';
 import { buildAlternates, languagesList } from '../i18n/ui';
 
-const routes = ['', 'opening-hours', 'food', 'getting-there', ...extraGuideSlugs, 'nearby', ...placeSlugs.map((slug) => `nearby/${slug}`)];
+const routes = ['', 'opening-hours', 'food', 'getting-there', ...extraGuideSlugs, 'phnom-penh-travel-map', 'nearby', ...placeSlugs.map((slug) => `nearby/${slug}`)];
 const escape = (url: string) => url.replaceAll('&', '&amp;').replaceAll('<', '&lt;').replaceAll('"', '&quot;');
 
 export const GET: APIRoute = () => {

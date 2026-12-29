@@ -1,0 +1,7 @@
+---
+import TravelMap from '../../components/TravelMap.astro';
+export function getStaticPaths() {
+  return ['en','zh'].map(lang => ({ params: { lang } }));
+}
+---
+<TravelMap lang={Astro.params.lang === 'zh' ? 'zh' : 'en'} />
