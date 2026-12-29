@@ -1,7 +1,7 @@
 {
   "meta": {
     "title": "金边夜市旅游指南｜开放时间、地址、美食与交通",
-    "description": "计划前往河滨的金边夜市（Phsar Reatrey）？查看每周五至周日的营业时间、必吃街头美食、实时晚间天气与 Google 地图位置。"
+    "description": "计划前往河滨的金边夜市（Phsar Reatrey）？查看每周五至周日的营业时间、必吃街头美食、官方天气预报入口与 Google 地图位置。"
   },
   "header": {
     "siteName": "金边夜市",
@@ -51,7 +51,8 @@
   },
   "weather": {
     "title": "金边河滨晚间天气",
-    "subtitle": "今晚河边的天气，以及它对你的行程到底意味着什么。",
+    "subtitle": "前往河滨前，可查看柬埔寨气象局发布的天气预报。",
+    "forecastLink": "查看金边官方天气预报（英文）",
     "forecastTitle": "未来 7 天预报",
     "tonight": "今晚",
     "todayShort": "今天",
@@ -529,7 +530,7 @@
       },
       {
         "heading": "第三方服务",
-        "content": "本站提供 Google 地图外部链接，并使用 Google Analytics 了解访问情况。分析数据的存储依照您在 Cookie 设置页的选择；第三方平台有各自的隐私政策。"
+        "content": "本站提供 Google 地图外部链接，并使用 Google Analytics 了解访问情况。分析数据的存储依照您在 Cookie 设置页的选择；第三方平台有各自的隐私政策。 点击天气预报链接后，您将前往柬埔寨气象局网站。本站不会自动加载天气数据。"
       },
       {
         "heading": "您的权利",

@@ -84,6 +84,26 @@ const jsonLd = {
     </div>
   )}
   <p class="mt-4 text-lg text-gray-600">{tp.intro}</p>
+  {lang === 'en' && topic === 'food' && (
+    <section class="mt-6 rounded-2xl border border-teal-200 bg-teal-50 p-4 sm:p-6" aria-labelledby="vespa-food-tour">
+      <h2 id="vespa-food-tour" class="text-xl font-bold text-gray-900">Optional guided food tour</h2>
+      <p class="mt-2 text-gray-700">
+        Entry to Phnom Penh Night Market is free, and you can explore the food stalls on your own.
+        Klook lists an English-language evening Vespa food tour that stops at the market.
+      </p>
+      <a
+        href={'https://affiliate.klook.com/redirect?aid=150923&aff_adid=1717964&k_site=https%3A%2F%2Fwww.klook.com%2Fen-SG%2Factivity%2F116216-phnom-penh-evening-foodie-vespa-tour%2F'}
+        rel="sponsored"
+        aria-describedby="vespa-food-tour-disclosure"
+        class="mt-4 inline-flex min-h-[64px] w-full items-center justify-center rounded-xl bg-teal-800 px-4 py-3 text-center text-lg font-bold text-white hover:bg-teal-900 focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-teal-900 sm:w-auto sm:min-w-72"
+      >
+        Check tour dates and prices on Klook
+      </a>
+      <p id="vespa-food-tour-disclosure" class="mt-2 text-sm text-gray-700">
+        We may earn a commission if you book through this link.
+      </p>
+    </section>
+  )}
   {guide && (
     <>
       <a class="mt-5 inline-flex rounded-full bg-teal-700 px-5 py-3 font-semibold text-white hover:bg-teal-800" href={attraction.mapsUrl} target="_blank" rel="noopener noreferrer">🗺️ {editorial.map} ↗</a>
